@@ -1,0 +1,5034 @@
+{
+  "schema_version": 2,
+  "measurement_mode": "physical",
+  "kit_case_id": "DEMO-01",
+  "case_id": "DEMO-01",
+  "reviewer": "自动化模拟复核",
+  "started_at": "2026-12-29T08:14:33.626Z",
+  "finished_at": "2026-12-29T08:14:34.274Z",
+  "scale": {
+    "x_um_per_px": 1,
+    "y_um_per_px": 1,
+    "source": "合成演示，非实验标尺"
+  },
+  "coordinate_convention": "x grows right and y down from the top left; positions in image pixels",
+  "sources": {
+    "panck": {
+      "name": "panck",
+      "width": 544,
+      "height": 320,
+      "bytes": 348160,
+      "sha256": "854f80a5f81d0cbd03833e95ae3b957d7e514fb523716fd9370fcad7e820ad81",
+      "format": "u16",
+      "original_dtype": "uint16",
+      "hash_basis": "未压缩内嵌平面，小端字节"
+    },
+    "cd8": {
+      "name": "cd8",
+      "width": 544,
+      "height": 320,
+      "bytes": 348160,
+      "sha256": "0941d5d2cd78abda7fbfc2efd149a16265c85f98de2f81ddd90bc778f2e7f5dd",
+      "format": "u16",
+      "original_dtype": "uint16",
+      "hash_basis": "未压缩内嵌平面，小端字节"
+    },
+    "dapi": {
+      "name": "dapi",
+      "width": 544,
+      "height": 320,
+      "bytes": 348160,
+      "sha256": "d3b2babc40ae892c3b9eab89bdaaccf7968050a8f3b4a408a3b4d9aa2017a93a",
+      "format": "u16",
+      "original_dtype": "uint16",
+      "hash_basis": "未压缩内嵌平面，小端字节"
+    }
+  },
+  "overlay": null,
+  "timings": {
+    "stage1_seconds": 0.24030000007152558,
+    "stage2_seconds": 0.3432999999523163,
+    "paused_time_excluded": true
+  },
+  "geometry": {
+    "before": [
+      [
+        110,
+        188
+      ],
+      [
+        111,
+        201
+      ],
+      [
+        120,
+        221
+      ],
+      [
+        128,
+        231
+      ],
+      [
+        142,
+        240
+      ],
+      [
+        148,
+        246
+      ],
+      [
+        159,
+        251
+      ],
+      [
+        164,
+        251
+      ],
+      [
+        167,
+        246
+      ],
+      [
+        170,
+        246
+      ],
+      [
+        170,
+        254
+      ],
+      [
+        174,
+        258
+      ],
+      [
+        182,
+        262
+      ],
+      [
+        192,
+        265
+      ],
+      [
+        211,
+        274
+      ],
+      [
+        220,
+        272
+      ],
+      [
+        226,
+        276
+      ],
+      [
+        238,
+        277
+      ],
+      [
+        249,
+        275
+      ],
+      [
+        256,
+        270
+      ],
+      [
+        267,
+        266
+      ],
+      [
+        288,
+        247
+      ],
+      [
+        305,
+        237
+      ],
+      [
+        314,
+        235
+      ],
+      [
+        370,
+        234
+      ],
+      [
+        395,
+        228
+      ],
+      [
+        415,
+        217
+      ],
+      [
+        428,
+        205
+      ],
+      [
+        435,
+        193
+      ],
+      [
+        437,
+        184
+      ],
+      [
+        434,
+        178
+      ],
+      [
+        435,
+        164
+      ],
+      [
+        431,
+        152
+      ],
+      [
+        427,
+        144
+      ],
+      [
+        415,
+        129
+      ],
+      [
+        407,
+        121
+      ],
+      [
+        393,
+        112
+      ],
+      [
+        383,
+        103
+      ],
+      [
+        365,
+        92
+      ],
+      [
+        357,
+        89
+      ],
+      [
+        351,
+        84
+      ],
+      [
+        327,
+        74
+      ],
+      [
+        310,
+        71
+      ],
+      [
+        301,
+        72
+      ],
+      [
+        300,
+        78
+      ],
+      [
+        296,
+        80
+      ],
+      [
+        294,
+        78
+      ],
+      [
+        294,
+        72
+      ],
+      [
+        287,
+        70
+      ],
+      [
+        274,
+        70
+      ],
+      [
+        262,
+        68
+      ],
+      [
+        220,
+        47
+      ],
+      [
+        203,
+        47
+      ],
+      [
+        197,
+        44
+      ],
+      [
+        185,
+        44
+      ],
+      [
+        178,
+        46
+      ],
+      [
+        174,
+        50
+      ],
+      [
+        167,
+        50
+      ],
+      [
+        162,
+        52
+      ],
+      [
+        153,
+        60
+      ],
+      [
+        144,
+        75
+      ],
+      [
+        140,
+        89
+      ],
+      [
+        140,
+        110
+      ],
+      [
+        133,
+        121
+      ],
+      [
+        126,
+        141
+      ],
+      [
+        125,
+        148
+      ],
+      [
+        118,
+        160
+      ]
+    ],
+    "after": [
+      [
+        110,
+        188
+      ],
+      [
+        111,
+        201
+      ],
+      [
+        120,
+        221
+      ],
+      [
+        128,
+        231
+      ],
+      [
+        142,
+        240
+      ],
+      [
+        148,
+        246
+      ],
+      [
+        159,
+        251
+      ],
+      [
+        164,
+        251
+      ],
+      [
+        167,
+        246
+      ],
+      [
+        170,
+        246
+      ],
+      [
+        170,
+        254
+      ],
+      [
+        174,
+        258
+      ],
+      [
+        182,
+        262
+      ],
+      [
+        192,
+        265
+      ],
+      [
+        211,
+        274
+      ],
+      [
+        220,
+        272
+      ],
+      [
+        226,
+        276
+      ],
+      [
+        238,
+        277
+      ],
+      [
+        249,
+        275
+      ],
+      [
+        256,
+        270
+      ],
+      [
+        267,
+        266
+      ],
+      [
+        288,
+        247
+      ],
+      [
+        305,
+        237
+      ],
+      [
+        314,
+        235
+      ],
+      [
+        370,
+        234
+      ],
+      [
+        395,
+        228
+      ],
+      [
+        415,
+        217
+      ],
+      [
+        428,
+        205
+      ],
+      [
+        435,
+        193
+      ],
+      [
+        437,
+        184
+      ],
+      [
+        434,
+        178
+      ],
+      [
+        435,
+        164
+      ],
+      [
+        431,
+        152
+      ],
+      [
+        427,
+        144
+      ],
+      [
+        415,
+        129
+      ],
+      [
+        407,
+        121
+      ],
+      [
+        393,
+        112
+      ],
+      [
+        383,
+        103
+      ],
+      [
+        365,
+        92
+      ],
+      [
+        357,
+        89
+      ],
+      [
+        351,
+        84
+      ],
+      [
+        327,
+        74
+      ],
+      [
+        310,
+        71
+      ],
+      [
+        301,
+        72
+      ],
+      [
+        300,
+        78
+      ],
+      [
+        296,
+        80
+      ],
+      [
+        294,
+        78
+      ],
+      [
+        294,
+        72
+      ],
+      [
+        287,
+        70
+      ],
+      [
+        274,
+        70
+      ],
+      [
+        262,
+        68
+      ],
+      [
+        220,
+        47
+      ],
+      [
+        203,
+        47
+      ],
+      [
+        197,
+        44
+      ],
+      [
+        185,
+        44
+      ],
+      [
+        178,
+        46
+      ],
+      [
+        174,
+        50
+      ],
+      [
+        167,
+        50
+      ],
+      [
+        162,
+        52
+      ],
+      [
+        153,
+        60
+      ],
+      [
+        144,
+        75
+      ],
+      [
+        140,
+        89
+      ],
+      [
+        140,
+        110
+      ],
+      [
+        133,
+        121
+      ],
+      [
+        126,
+        141
+      ],
+      [
+        125,
+        148
+      ],
+      [
+        118,
+        160
+      ]
+    ],
+    "changed": false,
+    "units": "px"
+  },
+  "queue": {
+    "radius_um": 20,
+    "metric": "unsigned Euclidean distance to nearest polygon segment, both sides",
+    "ids": [
+      "96",
+      "60",
+      "88",
+      "23",
+      "15",
+      "19",
+      "38",
+      "30",
+      "98",
+      "82",
+      "53",
+      "40",
+      "80",
+      "28",
+      "58",
+      "86",
+      "102",
+      "33",
+      "89",
+      "43",
+      "93",
+      "16",
+      "69"
+    ]
+  },
+  "readouts": {
+    "definition": "近界阳性 CD8 / 表内全部阳性 CD8，边界两侧均计，存疑不计入分母",
+    "before": {
+      "near_positive": 7,
+      "positive_total": 38,
+      "uncertain": 0,
+      "rate_pct": 18.42105263157895
+    },
+    "after": {
+      "near_positive": 9,
+      "positive_total": 40,
+      "uncertain": 1,
+      "rate_pct": 22.5
+    },
+    "delta_pp": 4.078947368421051
+  },
+  "cells": [
+    {
+      "id": "1",
+      "x": 462,
+      "y": 12,
+      "initial": 0,
+      "score": 925.0079681274901,
+      "final": 0,
+      "reviewed": false,
+      "review_seconds": 0,
+      "distance_before_um": 120.50726119201283,
+      "distance_after_um": 120.50726119201283,
+      "changed": false
+    },
+    {
+      "id": "2",
+      "x": 52,
+      "y": 13,
+      "initial": 0,
+      "score": 2351.3253012048194,
+      "final": 0,
+      "reviewed": false,
+      "review_seconds": 0,
+      "distance_before_um": 110.7880860020607,
+      "distance_after_um": 110.7880860020607,
+      "changed": false
+    },
+    {
+      "id": "3",
+      "x": 85,
+      "y": 15,
+      "initial": 0,
+      "score": 2199.9570815450643,
+      "final": 0,
+      "reviewed": false,
+      "review_seconds": 0,
+      "distance_before_um": 81.54140052758474,
+      "distance_after_um": 81.54140052758474,
+      "changed": false
+    },
+    {
+      "id": "4",
+      "x": 253,
+      "y": 15,
+      "initial": 0,
+      "score": 1021.0341365461848,
+      "final": 0,
+      "reviewed": false,
+      "review_seconds": 0,
+      "distance_before_um": 43.379718763495916,
+      "distance_after_um": 43.379718763495916,
+      "changed": false
+    },
+    {
+      "id": "5",
+      "x": 534,
+      "y": 16,
+      "initial": 0,
+      "score": 1252.7977528089887,
+      "final": 0,
+      "reviewed": false,
+      "review_seconds": 0,
+      "distance_before_um": 164.10362579784763,
+      "distance_after_um": 164.10362579784763,
+      "changed": false
+    },
+    {
+      "id": "6",
+      "x": 20,
+      "y": 18,
+      "initial": 0,
+      "score": 1984.4229508196722,
+      "final": 0,
+      "reviewed": false,
+      "review_seconds": 0,
+      "distance_before_um": 136.4734406395618,
+      "distance_after_um": 136.4734406395618,
+      "changed": false
+    },
+    {
+      "id": "7",
+      "x": 428,
+      "y": 19,
+      "initial": 0,
+      "score": 1535.0973782771534,
+      "final": 0,
+      "reviewed": false,
+      "review_seconds": 0,
+      "distance_before_um": 95.14092445219343,
+      "distance_after_um": 95.14092445219343,
+      "changed": false
+    },
+    {
+      "id": "8",
+      "x": 362,
+      "y": 21,
+      "initial": 0,
+      "score": 525.5220883534137,
+      "final": 0,
+      "reviewed": false,
+      "review_seconds": 0,
+      "distance_before_um": 62.38461538461538,
+      "distance_after_um": 62.38461538461538,
+      "changed": false
+    },
+    {
+      "id": "9",
+      "x": 194,
+      "y": 23,
+      "initial": 0,
+      "score": 747.1794871794871,
+      "final": 0,
+      "reviewed": false,
+      "review_seconds": 0,
+      "distance_before_um": 21,
+      "distance_after_um": 21,
+      "changed": false
+    },
+    {
+      "id": "10",
+      "x": 289,
+      "y": 24,
+      "initial": 1,
+      "score": 19454.005405405405,
+      "final": 1,
+      "reviewed": false,
+      "review_seconds": 0,
+      "distance_before_um": 46.04345773288535,
+      "distance_after_um": 46.04345773288535,
+      "changed": false
+    },
+    {
+      "id": "11",
+      "x": 114,
+      "y": 26,
+      "initial": 0,
+      "score": 332.5767790262172,
+      "final": 0,
+      "reviewed": false,
+      "review_seconds": 0,
+      "distance_before_um": 51.73973328110611,
+      "distance_after_um": 51.73973328110611,
+      "changed": false
+    },
+    {
+      "id": "12",
+      "x": 108.12359550561797,
+      "y": 44.8876404494382,
+      "initial": 0,
+      "score": 951.9119850187267,
+      "final": 0,
+      "reviewed": false,
+      "review_seconds": 0,
+      "distance_before_um": 46.2564442286059,
+      "distance_after_um": 46.2564442286059,
+      "changed": false
+    },
+    {
+      "id": "13",
+      "x": 30,
+      "y": 46,
+      "initial": 0,
+      "score": 753.9924623115578,
+      "final": 0,
+      "reviewed": false,
+      "review_seconds": 0,
+      "distance_before_um": 117.58064274007782,
+      "distance_after_um": 117.58064274007782,
+      "changed": false
+    },
+    {
+      "id": "14",
+      "x": 74,
+      "y": 46,
+      "initial": 1,
+      "score": 28476.974226804123,
+      "final": 1,
+      "reviewed": false,
+      "review_seconds": 0,
+      "distance_before_um": 75.76938695805846,
+      "distance_after_um": 75.76938695805846,
+      "changed": false
+    },
+    {
+      "id": "15",
+      "x": 172,
+      "y": 47,
+      "initial": 0,
+      "score": 2223.1535580524346,
+      "final": 0,
+      "reviewed": true,
+      "review_seconds": 0.00040000009536744763,
+      "distance_before_um": 3,
+      "distance_after_um": 3,
+      "decision_at": "2026-12-29T08:14:34.253Z",
+      "changed": false
+    },
+    {
+      "id": "16",
+      "x": 266,
+      "y": 48,
+      "initial": 1,
+      "score": 34344.394594594596,
+      "final": 1,
+      "reviewed": true,
+      "review_seconds": 0.00019999992847441472,
+      "distance_before_um": 19.67739820199815,
+      "distance_after_um": 19.67739820199815,
+      "decision_at": "2026-12-29T08:14:34.258Z",
+      "changed": false
+    },
+    {
+      "id": "17",
+      "x": 469,
+      "y": 48,
+      "initial": 1,
+      "score": 27382.698795180724,
+      "final": 1,
+      "reviewed": false,
+      "review_seconds": 0,
+      "distance_before_um": 95.77577981932592,
+      "distance_after_um": 95.77577981932592,
+      "changed": false
+    },
+    {
+      "id": "18",
+      "x": 304,
+      "y": 49,
+      "initial": 0,
+      "score": 2219.1882845188284,
+      "final": 0,
+      "reviewed": false,
+      "review_seconds": 0,
+      "distance_before_um": 22.528031319268695,
+      "distance_after_um": 22.528031319268695,
+      "changed": false
+    },
+    {
+      "id": "19",
+      "x": 205,
+      "y": 50,
+      "initial": 1,
+      "score": 22944.60843373494,
+      "final": 1,
+      "reviewed": true,
+      "review_seconds": 0.0005000000000000004,
+      "distance_before_um": 3,
+      "distance_after_um": 3,
+      "decision_at": "2026-12-29T08:14:34.254Z",
+      "changed": false
+    },
+    {
+      "id": "20",
+      "x": 412,
+      "y": 50,
+      "initial": 1,
+      "score": 27395.850187265918,
+      "final": 1,
+      "reviewed": false,
+      "review_seconds": 0,
+      "distance_before_um": 60.345987457719104,
+      "distance_after_um": 60.345987457719104,
+      "changed": false
+    },
+    {
+      "id": "21",
+      "x": 376,
+      "y": 51,
+      "initial": 0,
+      "score": 11898.683720930232,
+      "final": 0,
+      "reviewed": false,
+      "review_seconds": 0,
+      "distance_before_um": 41.400483088968905,
+      "distance_after_um": 41.400483088968905,
+      "changed": false
+    },
+    {
+      "id": "22",
+      "x": 131,
+      "y": 55,
+      "initial": 1,
+      "score": 32408,
+      "final": 1,
+      "reviewed": false,
+      "review_seconds": 0,
+      "distance_before_um": 21.437323142813604,
+      "distance_after_um": 21.437323142813604,
+      "changed": false
+    },
+    {
+      "id": "23",
+      "x": 297,
+      "y": 77,
+      "initial": 1,
+      "score": 23648.423255813956,
+      "final": 0,
+      "reviewed": true,
+      "review_seconds": 0.05689999997615813,
+      "distance_before_um": 2.23606797749979,
+      "distance_after_um": 2.23606797749979,
+      "decision_at": "2026-12-29T08:14:34.253Z",
+      "changed": true
+    },
+    {
+      "id": "24",
+      "x": 397,
+      "y": 77,
+      "initial": 0,
+      "score": 2615.7848605577688,
+      "final": 0,
+      "reviewed": false,
+      "review_seconds": 0,
+      "distance_before_um": 29.485627807306585,
+      "distance_after_um": 29.485627807306585,
+      "changed": false
+    },
+    {
+      "id": "25",
+      "x": 228,
+      "y": 78,
+      "initial": 1,
+      "score": 23782.353556485356,
+      "final": 1,
+      "reviewed": false,
+      "review_seconds": 0,
+      "distance_before_um": 24.149534156997728,
+      "distance_after_um": 24.149534156997728,
+      "changed": false
+    },
+    {
+      "id": "26",
+      "x": 92,
+      "y": 79,
+      "initial": 0,
+      "score": 2700.992509363296,
+      "final": 0,
+      "reviewed": false,
+      "review_seconds": 0,
+      "distance_before_um": 49.03060268852505,
+      "distance_after_um": 49.03060268852505,
+      "changed": false
+    },
+    {
+      "id": "27",
+      "x": 53,
+      "y": 81,
+      "initial": 0,
+      "score": 708.929718875502,
+      "final": 0,
+      "reviewed": false,
+      "review_seconds": 0,
+      "distance_before_um": 87.36704184073076,
+      "distance_after_um": 87.36704184073076,
+      "changed": false
+    },
+    {
+      "id": "28",
+      "x": 153,
+      "y": 81,
+      "initial": 0,
+      "score": 933.9250936329588,
+      "final": 0,
+      "reviewed": true,
+      "review_seconds": 0.00020000004768372381,
+      "distance_before_um": 10.302042296151678,
+      "distance_after_um": 10.302042296151678,
+      "decision_at": "2026-12-29T08:14:34.256Z",
+      "changed": false
+    },
+    {
+      "id": "29",
+      "x": 425,
+      "y": 83,
+      "initial": 0,
+      "score": 2276.119850187266,
+      "final": 0,
+      "reviewed": false,
+      "review_seconds": 0,
+      "distance_before_um": 41.698418707952015,
+      "distance_after_um": 41.698418707952015,
+      "changed": false
+    },
+    {
+      "id": "30",
+      "x": 358,
+      "y": 85,
+      "initial": 1,
+      "score": 25441.52490421456,
+      "final": 1,
+      "reviewed": true,
+      "review_seconds": 0.00029999995231627663,
+      "distance_before_um": 3.713069518053983,
+      "distance_after_um": 3.713069518053983,
+      "decision_at": "2026-12-29T08:14:34.255Z",
+      "changed": false
+    },
+    {
+      "id": "31",
+      "x": 498,
+      "y": 85,
+      "initial": 0,
+      "score": 751.4000000000001,
+      "final": 0,
+      "reviewed": false,
+      "review_seconds": 0,
+      "distance_before_um": 92.29869327616619,
+      "distance_after_um": 92.29869327616619,
+      "changed": false
+    },
+    {
+      "id": "32",
+      "x": 113.5,
+      "y": 87,
+      "initial": 1,
+      "score": 19474.87218045113,
+      "final": 1,
+      "reviewed": false,
+      "review_seconds": 0,
+      "distance_before_um": 26.575364531836627,
+      "distance_after_um": 26.575364531836627,
+      "changed": false
+    },
+    {
+      "id": "33",
+      "x": 318,
+      "y": 87,
+      "initial": 0,
+      "score": 1080.0294117647059,
+      "final": 1,
+      "reviewed": true,
+      "review_seconds": 0.00009999990463255282,
+      "distance_before_um": 14.366254269814608,
+      "distance_after_um": 14.366254269814608,
+      "decision_at": "2026-12-29T08:14:34.257Z",
+      "changed": true
+    },
+    {
+      "id": "34",
+      "x": 534.964,
+      "y": 89,
+      "initial": 0,
+      "score": 2357.668,
+      "final": 0,
+      "reviewed": false,
+      "review_seconds": 0,
+      "distance_before_um": 121.16610621786941,
+      "distance_after_um": 121.16610621786941,
+      "changed": false
+    },
+    {
+      "id": "35",
+      "x": 253,
+      "y": 90,
+      "initial": 1,
+      "score": 21214.91845493562,
+      "final": 1,
+      "reviewed": false,
+      "review_seconds": 0,
+      "distance_before_um": 23.769728648009426,
+      "distance_after_um": 23.769728648009426,
+      "changed": false
+    },
+    {
+      "id": "36",
+      "x": 333,
+      "y": 108,
+      "initial": 0,
+      "score": 2547.2571428571428,
+      "final": 0,
+      "reviewed": false,
+      "review_seconds": 0,
+      "distance_before_um": 29.076923076923077,
+      "distance_after_um": 29.076923076923077,
+      "changed": false
+    },
+    {
+      "id": "37",
+      "x": 99,
+      "y": 110,
+      "initial": 0,
+      "score": 567.5836909871246,
+      "final": 0,
+      "reviewed": false,
+      "review_seconds": 0,
+      "distance_before_um": 35.72503878845376,
+      "distance_after_um": 35.72503878845376,
+      "changed": false
+    },
+    {
+      "id": "38",
+      "x": 136,
+      "y": 110,
+      "initial": 1,
+      "score": 20414.150234741785,
+      "final": 1,
+      "reviewed": true,
+      "review_seconds": 0.00039999997615813854,
+      "distance_before_um": 3.37464595092843,
+      "distance_after_um": 3.37464595092843,
+      "decision_at": "2026-12-29T08:14:34.254Z",
+      "changed": false
+    },
+    {
+      "id": "39",
+      "x": 443,
+      "y": 111,
+      "initial": 0,
+      "score": 2038.6265060240962,
+      "final": 0,
+      "reviewed": false,
+      "review_seconds": 0,
+      "distance_before_um": 33.10883752038448,
+      "distance_after_um": 33.10883752038448,
+      "changed": false
+    },
+    {
+      "id": "40",
+      "x": 412,
+      "y": 114,
+      "initial": 1,
+      "score": 26563.10486891386,
+      "final": 1,
+      "reviewed": true,
+      "review_seconds": 0.00020000004768372381,
+      "distance_before_um": 8.602325267042627,
+      "distance_after_um": 8.602325267042627,
+      "decision_at": "2026-12-29T08:14:34.256Z",
+      "changed": false
+    },
+    {
+      "id": "41",
+      "x": 307,
+      "y": 116,
+      "initial": 0,
+      "score": 599.8605150214593,
+      "final": 0,
+      "reviewed": false,
+      "review_seconds": 0,
+      "distance_before_um": 37.64306044943742,
+      "distance_after_um": 37.64306044943742,
+      "changed": false
+    },
+    {
+      "id": "42",
+      "x": 169,
+      "y": 118,
+      "initial": 0,
+      "score": 2064.7675675675678,
+      "final": 0,
+      "reviewed": false,
+      "review_seconds": 0,
+      "distance_before_um": 30.083217912982647,
+      "distance_after_um": 30.083217912982647,
+      "changed": false
+    },
+    {
+      "id": "43",
+      "x": 374,
+      "y": 119,
+      "initial": 0,
+      "score": 1376.9887640449438,
+      "final": 0,
+      "reviewed": true,
+      "review_seconds": 0.00019999992847441472,
+      "distance_before_um": 17.91338892455671,
+      "distance_after_um": 17.91338892455671,
+      "decision_at": "2026-12-29T08:14:34.258Z",
+      "changed": false
+    },
+    {
+      "id": "44",
+      "x": 505,
+      "y": 120,
+      "initial": 0,
+      "score": 792.3790613718411,
+      "final": 0,
+      "reviewed": false,
+      "review_seconds": 0,
+      "distance_before_um": 80.62257748298549,
+      "distance_after_um": 80.62257748298549,
+      "changed": false
+    },
+    {
+      "id": "45",
+      "x": 479,
+      "y": 122,
+      "initial": 0,
+      "score": 1813.3673469387754,
+      "final": 0,
+      "reviewed": false,
+      "review_seconds": 0,
+      "distance_before_um": 56.3489130329947,
+      "distance_after_um": 56.3489130329947,
+      "changed": false
+    },
+    {
+      "id": "46",
+      "x": 159,
+      "y": 141,
+      "initial": 0,
+      "score": 2298.92972972973,
+      "final": 0,
+      "reviewed": false,
+      "review_seconds": 0,
+      "distance_before_um": 31.147325760078573,
+      "distance_after_um": 31.147325760078573,
+      "changed": false
+    },
+    {
+      "id": "47",
+      "x": 352,
+      "y": 141,
+      "initial": 0,
+      "score": 2225.4798534798533,
+      "final": 0,
+      "reviewed": false,
+      "review_seconds": 0,
+      "distance_before_um": 48.58965997184767,
+      "distance_after_um": 48.58965997184767,
+      "changed": false
+    },
+    {
+      "id": "48",
+      "x": 462,
+      "y": 141,
+      "initial": 1,
+      "score": 30380.456928838954,
+      "final": 1,
+      "reviewed": false,
+      "review_seconds": 0,
+      "distance_before_um": 32.89376840679706,
+      "distance_after_um": 32.89376840679706,
+      "changed": false
+    },
+    {
+      "id": "49",
+      "x": 55,
+      "y": 142,
+      "initial": 0,
+      "score": 1655.0459363957598,
+      "final": 0,
+      "reviewed": false,
+      "review_seconds": 0,
+      "distance_before_um": 65.52098900352466,
+      "distance_after_um": 65.52098900352466,
+      "changed": false
+    },
+    {
+      "id": "50",
+      "x": 80,
+      "y": 143,
+      "initial": 1,
+      "score": 26723.427906976744,
+      "final": 1,
+      "reviewed": false,
+      "review_seconds": 0,
+      "distance_before_um": 41.62931659299729,
+      "distance_after_um": 41.62931659299729,
+      "changed": false
+    },
+    {
+      "id": "51",
+      "x": 191,
+      "y": 145,
+      "initial": 0,
+      "score": 906.1731448763251,
+      "final": 0,
+      "reviewed": false,
+      "review_seconds": 0,
+      "distance_before_um": 61.817378101098065,
+      "distance_after_um": 61.817378101098065,
+      "changed": false
+    },
+    {
+      "id": "52",
+      "x": 319,
+      "y": 145,
+      "initial": 1,
+      "score": 27555.82392026578,
+      "final": 1,
+      "reviewed": false,
+      "review_seconds": 0,
+      "distance_before_um": 67.67569726275453,
+      "distance_after_um": 67.67569726275453,
+      "changed": false
+    },
+    {
+      "id": "53",
+      "x": 120,
+      "y": 146,
+      "initial": 0,
+      "score": 1669.5205992509364,
+      "final": 1,
+      "reviewed": true,
+      "review_seconds": 0.00029999995231627663,
+      "distance_before_um": 5.232590180780452,
+      "distance_after_um": 5.232590180780452,
+      "decision_at": "2026-12-29T08:14:34.256Z",
+      "changed": true
+    },
+    {
+      "id": "54",
+      "x": 291,
+      "y": 146,
+      "initial": 0,
+      "score": 1807.3302325581394,
+      "final": 0,
+      "reviewed": false,
+      "review_seconds": 0,
+      "distance_before_um": 66.18912297349165,
+      "distance_after_um": 66.18912297349165,
+      "changed": false
+    },
+    {
+      "id": "55",
+      "x": 399,
+      "y": 146,
+      "initial": 0,
+      "score": 615.7715355805243,
+      "final": 0,
+      "reviewed": false,
+      "review_seconds": 0,
+      "distance_before_um": 23.113716759513697,
+      "distance_after_um": 23.113716759513697,
+      "changed": false
+    },
+    {
+      "id": "56",
+      "x": 525,
+      "y": 149,
+      "initial": 0,
+      "score": 2317.892018779343,
+      "final": 0,
+      "reviewed": false,
+      "review_seconds": 0,
+      "distance_before_um": 91.24143795447328,
+      "distance_after_um": 91.24143795447328,
+      "changed": false
+    },
+    {
+      "id": "57",
+      "x": 18,
+      "y": 152,
+      "initial": 0,
+      "score": 559.1012145748988,
+      "final": 0,
+      "reviewed": false,
+      "review_seconds": 0,
+      "distance_before_um": 98.35016378726134,
+      "distance_after_um": 98.35016378726134,
+      "changed": false
+    },
+    {
+      "id": "58",
+      "x": 419,
+      "y": 153,
+      "initial": 0,
+      "score": 1888.765917602996,
+      "final": 0,
+      "reviewed": true,
+      "review_seconds": 0.00020000004768372381,
+      "distance_before_um": 11.180339887498949,
+      "distance_after_um": 11.180339887498949,
+      "decision_at": "2026-12-29T08:14:34.256Z",
+      "changed": false
+    },
+    {
+      "id": "59",
+      "x": 63,
+      "y": 172,
+      "initial": 0,
+      "score": 1477.867469879518,
+      "final": 0,
+      "reviewed": false,
+      "review_seconds": 0,
+      "distance_before_um": 49.58716358547674,
+      "distance_after_um": 49.58716358547674,
+      "changed": false
+    },
+    {
+      "id": "60",
+      "x": 435,
+      "y": 176,
+      "initial": 0,
+      "score": 1134.4418604651162,
+      "final": 0,
+      "reviewed": true,
+      "review_seconds": 0.06679999995231628,
+      "distance_before_um": 0.8549645998549158,
+      "distance_after_um": 0.8549645998549158,
+      "decision_at": "2026-12-29T08:14:34.130Z",
+      "changed": false
+    },
+    {
+      "id": "61",
+      "x": 511,
+      "y": 176,
+      "initial": 1,
+      "score": 28158.502040816325,
+      "final": 1,
+      "reviewed": false,
+      "review_seconds": 0,
+      "distance_before_um": 74.43117626371358,
+      "distance_after_um": 74.43117626371358,
+      "changed": false
+    },
+    {
+      "id": "62",
+      "x": 301,
+      "y": 181,
+      "initial": 1,
+      "score": 27967.88510638298,
+      "final": 1,
+      "reviewed": false,
+      "review_seconds": 0,
+      "distance_before_um": 55.534197201575985,
+      "distance_after_um": 55.534197201575985,
+      "changed": false
+    },
+    {
+      "id": "63",
+      "x": 335,
+      "y": 181,
+      "initial": 0,
+      "score": 1279,
+      "final": 0,
+      "reviewed": false,
+      "review_seconds": 0,
+      "distance_before_um": 53.61645213989947,
+      "distance_after_um": 53.61645213989947,
+      "changed": false
+    },
+    {
+      "id": "64",
+      "x": 231,
+      "y": 182,
+      "initial": 0,
+      "score": 401.70491803278685,
+      "final": 0,
+      "reviewed": false,
+      "review_seconds": 0,
+      "distance_before_um": 86.45229898620394,
+      "distance_after_um": 86.45229898620394,
+      "changed": false
+    },
+    {
+      "id": "65",
+      "x": 270,
+      "y": 182,
+      "initial": 0,
+      "score": 1508.530516431925,
+      "final": 0,
+      "reviewed": false,
+      "review_seconds": 0,
+      "distance_before_um": 65.1520862633961,
+      "distance_after_um": 65.1520862633961,
+      "changed": false
+    },
+    {
+      "id": "66",
+      "x": 204,
+      "y": 183,
+      "initial": 0,
+      "score": 754.4655737704918,
+      "final": 0,
+      "reviewed": false,
+      "review_seconds": 0,
+      "distance_before_um": 71.58910531638176,
+      "distance_after_um": 71.58910531638176,
+      "changed": false
+    },
+    {
+      "id": "67",
+      "x": 159,
+      "y": 204,
+      "initial": 1,
+      "score": 31223.43172690763,
+      "final": 1,
+      "reviewed": false,
+      "review_seconds": 0,
+      "distance_before_um": 39.475304165885404,
+      "distance_after_um": 39.475304165885404,
+      "changed": false
+    },
+    {
+      "id": "68",
+      "x": 288,
+      "y": 204,
+      "initial": 1,
+      "score": 32797.87854251012,
+      "final": 1,
+      "reviewed": false,
+      "review_seconds": 0,
+      "distance_before_um": 37.12142238654117,
+      "distance_after_um": 37.12142238654117,
+      "changed": false
+    },
+    {
+      "id": "69",
+      "x": 385,
+      "y": 210,
+      "initial": 0,
+      "score": 466.1171548117155,
+      "final": 0,
+      "reviewed": true,
+      "review_seconds": 0.00020000004768372381,
+      "distance_before_um": 19.83670096040256,
+      "distance_after_um": 19.83670096040256,
+      "decision_at": "2026-12-29T08:14:34.258Z",
+      "changed": false
+    },
+    {
+      "id": "70",
+      "x": 90,
+      "y": 211,
+      "initial": 0,
+      "score": 618.8571428571429,
+      "final": 0,
+      "reviewed": false,
+      "review_seconds": 0,
+      "distance_before_um": 23.253998381965214,
+      "distance_after_um": 23.253998381965214,
+      "changed": false
+    },
+    {
+      "id": "71",
+      "x": 455,
+      "y": 211,
+      "initial": 1,
+      "score": 32215.761818181818,
+      "final": 1,
+      "reviewed": false,
+      "review_seconds": 0,
+      "distance_before_um": 26.34525647740222,
+      "distance_after_um": 26.34525647740222,
+      "changed": false
+    },
+    {
+      "id": "72",
+      "x": 331,
+      "y": 212,
+      "initial": 0,
+      "score": 719.5,
+      "final": 0,
+      "reviewed": false,
+      "review_seconds": 0,
+      "distance_before_um": 22.692810745858218,
+      "distance_after_um": 22.692810745858218,
+      "changed": false
+    },
+    {
+      "id": "73",
+      "x": 52,
+      "y": 213,
+      "initial": 0,
+      "score": 2594.4401544401544,
+      "final": 0,
+      "reviewed": false,
+      "review_seconds": 0,
+      "distance_before_um": 60.20797289396148,
+      "distance_after_um": 60.20797289396148,
+      "changed": false
+    },
+    {
+      "id": "74",
+      "x": 495,
+      "y": 213,
+      "initial": 0,
+      "score": 1537.2140350877194,
+      "final": 0,
+      "reviewed": false,
+      "review_seconds": 0,
+      "distance_before_um": 63.24555320336759,
+      "distance_after_um": 63.24555320336759,
+      "changed": false
+    },
+    {
+      "id": "75",
+      "x": 19,
+      "y": 214,
+      "initial": 0,
+      "score": 1511.9213483146068,
+      "final": 0,
+      "reviewed": false,
+      "review_seconds": 0,
+      "distance_before_um": 92.91393867445292,
+      "distance_after_um": 92.91393867445292,
+      "changed": false
+    },
+    {
+      "id": "76",
+      "x": 225,
+      "y": 216,
+      "initial": 1,
+      "score": 22810.37297297297,
+      "final": 1,
+      "reviewed": false,
+      "review_seconds": 0,
+      "distance_before_um": 56.222771187482394,
+      "distance_after_um": 56.222771187482394,
+      "changed": false
+    },
+    {
+      "id": "77",
+      "x": 534,
+      "y": 216,
+      "initial": 0,
+      "score": 2286.750936329588,
+      "final": 0,
+      "reviewed": false,
+      "review_seconds": 0,
+      "distance_before_um": 101.63660757817529,
+      "distance_after_um": 101.63660757817529,
+      "changed": false
+    },
+    {
+      "id": "78",
+      "x": 250,
+      "y": 218,
+      "initial": 0,
+      "score": 1167.2122448979592,
+      "final": 0,
+      "reviewed": false,
+      "review_seconds": 0,
+      "distance_before_um": 46.99924390541616,
+      "distance_after_um": 46.99924390541616,
+      "changed": false
+    },
+    {
+      "id": "79",
+      "x": 100,
+      "y": 240,
+      "initial": 0,
+      "score": 1895.4419475655432,
+      "final": 0,
+      "reviewed": false,
+      "review_seconds": 0,
+      "distance_before_um": 27.48658209239467,
+      "distance_after_um": 27.48658209239467,
+      "changed": false
+    },
+    {
+      "id": "80",
+      "x": 278,
+      "y": 243,
+      "initial": 0,
+      "score": 2027.3462897526501,
+      "final": 0,
+      "reviewed": true,
+      "review_seconds": 0.00029999995231627663,
+      "distance_before_um": 9.675276356186346,
+      "distance_after_um": 9.675276356186346,
+      "decision_at": "2026-12-29T08:14:34.256Z",
+      "changed": false
+    },
+    {
+      "id": "81",
+      "x": 69,
+      "y": 245,
+      "initial": 1,
+      "score": 34177.43347639485,
+      "final": 1,
+      "reviewed": false,
+      "review_seconds": 0,
+      "distance_before_um": 56.3648826841678,
+      "distance_after_um": 56.3648826841678,
+      "changed": false
+    },
+    {
+      "id": "82",
+      "x": 140,
+      "y": 245,
+      "initial": 0,
+      "score": 2521.187265917603,
+      "final": 0,
+      "reviewed": true,
+      "review_seconds": 0.00029999995231627663,
+      "distance_before_um": 4.949747468305833,
+      "distance_after_um": 4.949747468305833,
+      "decision_at": "2026-12-29T08:14:34.255Z",
+      "changed": false
+    },
+    {
+      "id": "83",
+      "x": 411,
+      "y": 246,
+      "initial": 0,
+      "score": 305.566265060241,
+      "final": 0,
+      "reviewed": false,
+      "review_seconds": 0,
+      "distance_before_um": 23.48258635253414,
+      "distance_after_um": 23.48258635253414,
+      "changed": false
+    },
+    {
+      "id": "84",
+      "x": 511,
+      "y": 246,
+      "initial": 0,
+      "score": 981.8154506437768,
+      "final": 0,
+      "reviewed": false,
+      "review_seconds": 0,
+      "distance_before_um": 92.35236082105752,
+      "distance_after_um": 92.35236082105752,
+      "changed": false
+    },
+    {
+      "id": "85",
+      "x": 27,
+      "y": 248,
+      "initial": 1,
+      "score": 24380.414847161574,
+      "final": 1,
+      "reviewed": false,
+      "review_seconds": 0,
+      "distance_before_um": 95.88854626916243,
+      "distance_after_um": 95.88854626916243,
+      "changed": false
+    },
+    {
+      "id": "86",
+      "x": 340,
+      "y": 248,
+      "initial": 0,
+      "score": 383.9901639344263,
+      "final": 0,
+      "reviewed": true,
+      "review_seconds": 0.00029999995231627663,
+      "distance_before_um": 13.462139498329735,
+      "distance_after_um": 13.462139498329735,
+      "decision_at": "2026-12-29T08:14:34.257Z",
+      "changed": false
+    },
+    {
+      "id": "87",
+      "x": 471,
+      "y": 248,
+      "initial": 1,
+      "score": 25310.751072961375,
+      "final": 1,
+      "reviewed": false,
+      "review_seconds": 0,
+      "distance_before_um": 60.81118318204309,
+      "distance_after_um": 60.81118318204309,
+      "changed": false
+    },
+    {
+      "id": "88",
+      "x": 168,
+      "y": 249,
+      "initial": 0,
+      "score": 1888.2145922746781,
+      "final": 2,
+      "reviewed": true,
+      "review_seconds": 0.06610000002384187,
+      "distance_before_um": 2,
+      "distance_after_um": 2,
+      "decision_at": "2026-12-29T08:14:34.196Z",
+      "changed": true
+    },
+    {
+      "id": "89",
+      "x": 197,
+      "y": 250,
+      "initial": 1,
+      "score": 18450.086046511628,
+      "final": 1,
+      "reviewed": true,
+      "review_seconds": 0.0003000000715255857,
+      "distance_before_um": 15.811388300841898,
+      "distance_after_um": 15.811388300841898,
+      "decision_at": "2026-12-29T08:14:34.257Z",
+      "changed": false
+    },
+    {
+      "id": "90",
+      "x": 319,
+      "y": 268,
+      "initial": 1,
+      "score": 19297.786516853932,
+      "final": 1,
+      "reviewed": false,
+      "review_seconds": 0,
+      "distance_before_um": 33.08401126048409,
+      "distance_after_um": 33.08401126048409,
+      "changed": false
+    },
+    {
+      "id": "91",
+      "x": 421,
+      "y": 268,
+      "initial": 0,
+      "score": 1484.0648648648648,
+      "final": 0,
+      "reviewed": false,
+      "review_seconds": 0,
+      "distance_before_um": 47.57852384114193,
+      "distance_after_um": 47.57852384114193,
+      "changed": false
+    },
+    {
+      "id": "92",
+      "x": 114,
+      "y": 269,
+      "initial": 0,
+      "score": 1204.1909547738694,
+      "final": 0,
+      "reviewed": false,
+      "review_seconds": 0,
+      "distance_before_um": 39.53538834269801,
+      "distance_after_um": 39.53538834269801,
+      "changed": false
+    },
+    {
+      "id": "93",
+      "x": 290,
+      "y": 270,
+      "initial": 0,
+      "score": 1514.739534883721,
+      "final": 0,
+      "reviewed": true,
+      "review_seconds": 0.0003000000715255857,
+      "distance_before_um": 18.39714956778499,
+      "distance_after_um": 18.39714956778499,
+      "decision_at": "2026-12-29T08:14:34.258Z",
+      "changed": false
+    },
+    {
+      "id": "94",
+      "x": 391,
+      "y": 271,
+      "initial": 1,
+      "score": 21136.907630522088,
+      "final": 1,
+      "reviewed": false,
+      "review_seconds": 0,
+      "distance_before_um": 40.87916217526096,
+      "distance_after_um": 40.87916217526096,
+      "changed": false
+    },
+    {
+      "id": "95",
+      "x": 460,
+      "y": 271,
+      "initial": 0,
+      "score": 910.0080321285141,
+      "final": 0,
+      "reviewed": false,
+      "review_seconds": 0,
+      "distance_before_um": 70.2922470831599,
+      "distance_after_um": 70.2922470831599,
+      "changed": false
+    },
+    {
+      "id": "96",
+      "x": 219,
+      "y": 272,
+      "initial": 0,
+      "score": 2265.7116104868915,
+      "final": 1,
+      "reviewed": true,
+      "review_seconds": 0.06470000004768371,
+      "distance_before_um": 0.21693045781865605,
+      "distance_after_um": 0.21693045781865605,
+      "decision_at": "2026-12-29T08:14:34.063Z",
+      "changed": true
+    },
+    {
+      "id": "97",
+      "x": 17,
+      "y": 273,
+      "initial": 1,
+      "score": 21755.487124463518,
+      "final": 1,
+      "reviewed": false,
+      "review_seconds": 0,
+      "distance_before_um": 115.3819743287486,
+      "distance_after_um": 115.3819743287486,
+      "changed": false
+    },
+    {
+      "id": "98",
+      "x": 258,
+      "y": 274,
+      "initial": 0,
+      "score": 2012.5387755102042,
+      "final": 0,
+      "reviewed": true,
+      "review_seconds": 0.0003000000715255857,
+      "distance_before_um": 4.4174102722651325,
+      "distance_after_um": 4.4174102722651325,
+      "decision_at": "2026-12-29T08:14:34.255Z",
+      "changed": false
+    },
+    {
+      "id": "99",
+      "x": 354,
+      "y": 275,
+      "initial": 0,
+      "score": 503.9957081545065,
+      "final": 0,
+      "reviewed": false,
+      "review_seconds": 0,
+      "distance_before_um": 40.707795830493104,
+      "distance_after_um": 40.707795830493104,
+      "changed": false
+    },
+    {
+      "id": "100",
+      "x": 91,
+      "y": 278,
+      "initial": 0,
+      "score": 645.4979919678715,
+      "final": 0,
+      "reviewed": false,
+      "review_seconds": 0,
+      "distance_before_um": 59.81638571495273,
+      "distance_after_um": 59.81638571495273,
+      "changed": false
+    },
+    {
+      "id": "101",
+      "x": 51,
+      "y": 280,
+      "initial": 1,
+      "score": 22970.138775510204,
+      "final": 1,
+      "reviewed": false,
+      "review_seconds": 0,
+      "distance_before_um": 90.73695565728013,
+      "distance_after_um": 90.73695565728013,
+      "changed": false
+    },
+    {
+      "id": "102",
+      "x": 194,
+      "y": 281,
+      "initial": 0,
+      "score": 771.1372093023256,
+      "final": 0,
+      "reviewed": true,
+      "review_seconds": 0.00020000004768372381,
+      "distance_before_um": 13.60363273281853,
+      "distance_after_um": 13.60363273281853,
+      "decision_at": "2026-12-29T08:14:34.257Z",
+      "changed": false
+    },
+    {
+      "id": "103",
+      "x": 490,
+      "y": 281,
+      "initial": 1,
+      "score": 19941.605150214593,
+      "final": 1,
+      "reviewed": false,
+      "review_seconds": 0,
+      "distance_before_um": 97.89842816113915,
+      "distance_after_um": 97.89842816113915,
+      "changed": false
+    },
+    {
+      "id": "104",
+      "x": 160,
+      "y": 282,
+      "initial": 0,
+      "score": 872.6147540983607,
+      "final": 0,
+      "reviewed": false,
+      "review_seconds": 0,
+      "distance_before_um": 27.78488797889961,
+      "distance_after_um": 27.78488797889961,
+      "changed": false
+    },
+    {
+      "id": "105",
+      "x": 27,
+      "y": 300,
+      "initial": 0,
+      "score": 936.8154506437768,
+      "final": 0,
+      "reviewed": false,
+      "review_seconds": 0,
+      "distance_before_um": 121.97170803500136,
+      "distance_after_um": 121.97170803500136,
+      "changed": false
+    },
+    {
+      "id": "106",
+      "x": 174,
+      "y": 301,
+      "initial": 1,
+      "score": 30731.915555555555,
+      "final": 1,
+      "reviewed": false,
+      "review_seconds": 0,
+      "distance_before_um": 39.654008208155666,
+      "distance_after_um": 39.654008208155666,
+      "changed": false
+    },
+    {
+      "id": "107",
+      "x": 269,
+      "y": 301,
+      "initial": 0,
+      "score": 779.8109540636042,
+      "final": 0,
+      "reviewed": false,
+      "review_seconds": 0,
+      "distance_before_um": 32.78183412575704,
+      "distance_after_um": 32.78183412575704,
+      "changed": false
+    },
+    {
+      "id": "108",
+      "x": 230,
+      "y": 302,
+      "initial": 1,
+      "score": 30260.02602230483,
+      "final": 1,
+      "reviewed": false,
+      "review_seconds": 0,
+      "distance_before_um": 25.57800779495191,
+      "distance_after_um": 25.57800779495191,
+      "changed": false
+    },
+    {
+      "id": "109",
+      "x": 471,
+      "y": 302,
+      "initial": 1,
+      "score": 26313.268199233717,
+      "final": 1,
+      "reviewed": false,
+      "review_seconds": 0,
+      "distance_before_um": 101.78899744078433,
+      "distance_after_um": 101.78899744078433,
+      "changed": false
+    },
+    {
+      "id": "110",
+      "x": 378,
+      "y": 303,
+      "initial": 0,
+      "score": 1994.743859649123,
+      "final": 0,
+      "reviewed": false,
+      "review_seconds": 0,
+      "distance_before_um": 69.46221994724903,
+      "distance_after_um": 69.46221994724903,
+      "changed": false
+    },
+    {
+      "id": "111",
+      "x": 333,
+      "y": 304,
+      "initial": 0,
+      "score": 827.4035087719299,
+      "final": 0,
+      "reviewed": false,
+      "review_seconds": 0,
+      "distance_before_um": 69.32823298675646,
+      "distance_after_um": 69.32823298675646,
+      "changed": false
+    },
+    {
+      "id": "112",
+      "x": 440,
+      "y": 306,
+      "initial": 0,
+      "score": 705.9700374531835,
+      "final": 0,
+      "reviewed": false,
+      "review_seconds": 0,
+      "distance_before_um": 90.03118461652548,
+      "distance_after_um": 90.03118461652548,
+      "changed": false
+    },
+    {
+      "id": "113",
+      "x": 63,
+      "y": 308,
+      "initial": 0,
+      "score": 719.5262172284645,
+      "final": 0,
+      "reviewed": false,
+      "review_seconds": 0,
+      "distance_before_um": 100.7670581092849,
+      "distance_after_um": 100.7670581092849,
+      "changed": false
+    },
+    {
+      "id": "114",
+      "x": 200,
+      "y": 311.31111111111113,
+      "initial": 1,
+      "score": 18077.124444444446,
+      "final": 1,
+      "reviewed": false,
+      "review_seconds": 0,
+      "distance_before_um": 38.89883047529425,
+      "distance_after_um": 38.89883047529425,
+      "changed": false
+    },
+    {
+      "id": "115",
+      "x": 404,
+      "y": 311,
+      "initial": 1,
+      "score": 23171.428571428572,
+      "final": 1,
+      "reviewed": false,
+      "review_seconds": 0,
+      "distance_before_um": 82.80850263666088,
+      "distance_after_um": 82.80850263666088,
+      "changed": false
+    },
+    {
+      "id": "116",
+      "x": 108,
+      "y": 311.82456140350877,
+      "initial": 0,
+      "score": 2492.1491228070176,
+      "final": 0,
+      "reviewed": false,
+      "review_seconds": 0,
+      "distance_before_um": 77.02514449168073,
+      "distance_after_um": 77.02514449168073,
+      "changed": false
+    },
+    {
+      "id": "117",
+      "x": 139,
+      "y": 311.8095238095238,
+      "initial": 1,
+      "score": 21078.042857142857,
+      "final": 1,
+      "reviewed": false,
+      "review_seconds": 0,
+      "distance_before_um": 64.01404678616282,
+      "distance_after_um": 64.01404678616282,
+      "changed": false
+    },
+    {
+      "id": "118",
+      "x": 511,
+      "y": 312.41206030150755,
+      "initial": 0,
+      "score": 1973.93216080402,
+      "final": 0,
+      "reviewed": false,
+      "review_seconds": 0,
+      "distance_before_um": 135.22400043092767,
+      "distance_after_um": 135.22400043092767,
+      "changed": false
+    }
+  ],
+  "display": {
+    "center_px": [
+      385,
+      210
+    ],
+    "channels": {
+      "panck": {
+        "brightness": 0,
+        "contrast": 100,
+        "raw_window": [
+          240,
+          47857
+        ]
+      },
+      "cd8": {
+        "brightness": 0,
+        "contrast": 100,
+        "raw_window": [
+          240,
+          47080
+        ]
+      },
+      "dapi": {
+        "brightness": 0,
+        "contrast": 100,
+        "raw_window": [
+          240,
+          41036
+        ]
+      }
+    },
+    "zoom": 3,
+    "overlay_visible": false,
+    "overlay_opacity": 0.35
+  },
+  "events": [
+    {
+      "type": "start_stage1",
+      "at": "2026-12-29T08:14:33.627Z",
+      "stage": 1,
+      "stage_seconds": 0.0006000000238418579,
+      "initial_vertices": [
+        [
+          110,
+          188
+        ],
+        [
+          111,
+          201
+        ],
+        [
+          120,
+          221
+        ],
+        [
+          128,
+          231
+        ],
+        [
+          142,
+          240
+        ],
+        [
+          148,
+          246
+        ],
+        [
+          159,
+          251
+        ],
+        [
+          164,
+          251
+        ],
+        [
+          167,
+          246
+        ],
+        [
+          170,
+          246
+        ],
+        [
+          170,
+          254
+        ],
+        [
+          174,
+          258
+        ],
+        [
+          182,
+          262
+        ],
+        [
+          192,
+          265
+        ],
+        [
+          211,
+          274
+        ],
+        [
+          220,
+          272
+        ],
+        [
+          226,
+          276
+        ],
+        [
+          238,
+          277
+        ],
+        [
+          249,
+          275
+        ],
+        [
+          256,
+          270
+        ],
+        [
+          267,
+          266
+        ],
+        [
+          288,
+          247
+        ],
+        [
+          305,
+          237
+        ],
+        [
+          314,
+          235
+        ],
+        [
+          370,
+          234
+        ],
+        [
+          395,
+          228
+        ],
+        [
+          415,
+          217
+        ],
+        [
+          428,
+          205
+        ],
+        [
+          435,
+          193
+        ],
+        [
+          437,
+          184
+        ],
+        [
+          434,
+          178
+        ],
+        [
+          435,
+          164
+        ],
+        [
+          431,
+          152
+        ],
+        [
+          427,
+          144
+        ],
+        [
+          415,
+          129
+        ],
+        [
+          407,
+          121
+        ],
+        [
+          393,
+          112
+        ],
+        [
+          383,
+          103
+        ],
+        [
+          365,
+          92
+        ],
+        [
+          357,
+          89
+        ],
+        [
+          351,
+          84
+        ],
+        [
+          327,
+          74
+        ],
+        [
+          310,
+          71
+        ],
+        [
+          301,
+          72
+        ],
+        [
+          300,
+          78
+        ],
+        [
+          296,
+          80
+        ],
+        [
+          294,
+          78
+        ],
+        [
+          294,
+          72
+        ],
+        [
+          287,
+          70
+        ],
+        [
+          274,
+          70
+        ],
+        [
+          262,
+          68
+        ],
+        [
+          220,
+          47
+        ],
+        [
+          203,
+          47
+        ],
+        [
+          197,
+          44
+        ],
+        [
+          185,
+          44
+        ],
+        [
+          178,
+          46
+        ],
+        [
+          174,
+          50
+        ],
+        [
+          167,
+          50
+        ],
+        [
+          162,
+          52
+        ],
+        [
+          153,
+          60
+        ],
+        [
+          144,
+          75
+        ],
+        [
+          140,
+          89
+        ],
+        [
+          140,
+          110
+        ],
+        [
+          133,
+          121
+        ],
+        [
+          126,
+          141
+        ],
+        [
+          125,
+          148
+        ],
+        [
+          118,
+          160
+        ]
+      ]
+    },
+    {
+      "type": "move_vertex",
+      "at": "2026-12-29T08:14:33.741Z",
+      "stage": 1,
+      "stage_seconds": 0.11420000004768371,
+      "index": 0,
+      "before": [
+        [
+          110,
+          188
+        ],
+        [
+          111,
+          201
+        ],
+        [
+          120,
+          221
+        ],
+        [
+          128,
+          231
+        ],
+        [
+          142,
+          240
+        ],
+        [
+          148,
+          246
+        ],
+        [
+          159,
+          251
+        ],
+        [
+          164,
+          251
+        ],
+        [
+          167,
+          246
+        ],
+        [
+          170,
+          246
+        ],
+        [
+          170,
+          254
+        ],
+        [
+          174,
+          258
+        ],
+        [
+          182,
+          262
+        ],
+        [
+          192,
+          265
+        ],
+        [
+          211,
+          274
+        ],
+        [
+          220,
+          272
+        ],
+        [
+          226,
+          276
+        ],
+        [
+          238,
+          277
+        ],
+        [
+          249,
+          275
+        ],
+        [
+          256,
+          270
+        ],
+        [
+          267,
+          266
+        ],
+        [
+          288,
+          247
+        ],
+        [
+          305,
+          237
+        ],
+        [
+          314,
+          235
+        ],
+        [
+          370,
+          234
+        ],
+        [
+          395,
+          228
+        ],
+        [
+          415,
+          217
+        ],
+        [
+          428,
+          205
+        ],
+        [
+          435,
+          193
+        ],
+        [
+          437,
+          184
+        ],
+        [
+          434,
+          178
+        ],
+        [
+          435,
+          164
+        ],
+        [
+          431,
+          152
+        ],
+        [
+          427,
+          144
+        ],
+        [
+          415,
+          129
+        ],
+        [
+          407,
+          121
+        ],
+        [
+          393,
+          112
+        ],
+        [
+          383,
+          103
+        ],
+        [
+          365,
+          92
+        ],
+        [
+          357,
+          89
+        ],
+        [
+          351,
+          84
+        ],
+        [
+          327,
+          74
+        ],
+        [
+          310,
+          71
+        ],
+        [
+          301,
+          72
+        ],
+        [
+          300,
+          78
+        ],
+        [
+          296,
+          80
+        ],
+        [
+          294,
+          78
+        ],
+        [
+          294,
+          72
+        ],
+        [
+          287,
+          70
+        ],
+        [
+          274,
+          70
+        ],
+        [
+          262,
+          68
+        ],
+        [
+          220,
+          47
+        ],
+        [
+          203,
+          47
+        ],
+        [
+          197,
+          44
+        ],
+        [
+          185,
+          44
+        ],
+        [
+          178,
+          46
+        ],
+        [
+          174,
+          50
+        ],
+        [
+          167,
+          50
+        ],
+        [
+          162,
+          52
+        ],
+        [
+          153,
+          60
+        ],
+        [
+          144,
+          75
+        ],
+        [
+          140,
+          89
+        ],
+        [
+          140,
+          110
+        ],
+        [
+          133,
+          121
+        ],
+        [
+          126,
+          141
+        ],
+        [
+          125,
+          148
+        ],
+        [
+          118,
+          160
+        ]
+      ],
+      "after": [
+        [
+          104,
+          178
+        ],
+        [
+          111,
+          201
+        ],
+        [
+          120,
+          221
+        ],
+        [
+          128,
+          231
+        ],
+        [
+          142,
+          240
+        ],
+        [
+          148,
+          246
+        ],
+        [
+          159,
+          251
+        ],
+        [
+          164,
+          251
+        ],
+        [
+          167,
+          246
+        ],
+        [
+          170,
+          246
+        ],
+        [
+          170,
+          254
+        ],
+        [
+          174,
+          258
+        ],
+        [
+          182,
+          262
+        ],
+        [
+          192,
+          265
+        ],
+        [
+          211,
+          274
+        ],
+        [
+          220,
+          272
+        ],
+        [
+          226,
+          276
+        ],
+        [
+          238,
+          277
+        ],
+        [
+          249,
+          275
+        ],
+        [
+          256,
+          270
+        ],
+        [
+          267,
+          266
+        ],
+        [
+          288,
+          247
+        ],
+        [
+          305,
+          237
+        ],
+        [
+          314,
+          235
+        ],
+        [
+          370,
+          234
+        ],
+        [
+          395,
+          228
+        ],
+        [
+          415,
+          217
+        ],
+        [
+          428,
+          205
+        ],
+        [
+          435,
+          193
+        ],
+        [
+          437,
+          184
+        ],
+        [
+          434,
+          178
+        ],
+        [
+          435,
+          164
+        ],
+        [
+          431,
+          152
+        ],
+        [
+          427,
+          144
+        ],
+        [
+          415,
+          129
+        ],
+        [
+          407,
+          121
+        ],
+        [
+          393,
+          112
+        ],
+        [
+          383,
+          103
+        ],
+        [
+          365,
+          92
+        ],
+        [
+          357,
+          89
+        ],
+        [
+          351,
+          84
+        ],
+        [
+          327,
+          74
+        ],
+        [
+          310,
+          71
+        ],
+        [
+          301,
+          72
+        ],
+        [
+          300,
+          78
+        ],
+        [
+          296,
+          80
+        ],
+        [
+          294,
+          78
+        ],
+        [
+          294,
+          72
+        ],
+        [
+          287,
+          70
+        ],
+        [
+          274,
+          70
+        ],
+        [
+          262,
+          68
+        ],
+        [
+          220,
+          47
+        ],
+        [
+          203,
+          47
+        ],
+        [
+          197,
+          44
+        ],
+        [
+          185,
+          44
+        ],
+        [
+          178,
+          46
+        ],
+        [
+          174,
+          50
+        ],
+        [
+          167,
+          50
+        ],
+        [
+          162,
+          52
+        ],
+        [
+          153,
+          60
+        ],
+        [
+          144,
+          75
+        ],
+        [
+          140,
+          89
+        ],
+        [
+          140,
+          110
+        ],
+        [
+          133,
+          121
+        ],
+        [
+          126,
+          141
+        ],
+        [
+          125,
+          148
+        ],
+        [
+          118,
+          160
+        ]
+      ]
+    },
+    {
+      "type": "undo_boundary",
+      "at": "2026-12-29T08:14:33.797Z",
+      "stage": 1,
+      "stage_seconds": 0.1705,
+      "before": [
+        [
+          104,
+          178
+        ],
+        [
+          111,
+          201
+        ],
+        [
+          120,
+          221
+        ],
+        [
+          128,
+          231
+        ],
+        [
+          142,
+          240
+        ],
+        [
+          148,
+          246
+        ],
+        [
+          159,
+          251
+        ],
+        [
+          164,
+          251
+        ],
+        [
+          167,
+          246
+        ],
+        [
+          170,
+          246
+        ],
+        [
+          170,
+          254
+        ],
+        [
+          174,
+          258
+        ],
+        [
+          182,
+          262
+        ],
+        [
+          192,
+          265
+        ],
+        [
+          211,
+          274
+        ],
+        [
+          220,
+          272
+        ],
+        [
+          226,
+          276
+        ],
+        [
+          238,
+          277
+        ],
+        [
+          249,
+          275
+        ],
+        [
+          256,
+          270
+        ],
+        [
+          267,
+          266
+        ],
+        [
+          288,
+          247
+        ],
+        [
+          305,
+          237
+        ],
+        [
+          314,
+          235
+        ],
+        [
+          370,
+          234
+        ],
+        [
+          395,
+          228
+        ],
+        [
+          415,
+          217
+        ],
+        [
+          428,
+          205
+        ],
+        [
+          435,
+          193
+        ],
+        [
+          437,
+          184
+        ],
+        [
+          434,
+          178
+        ],
+        [
+          435,
+          164
+        ],
+        [
+          431,
+          152
+        ],
+        [
+          427,
+          144
+        ],
+        [
+          415,
+          129
+        ],
+        [
+          407,
+          121
+        ],
+        [
+          393,
+          112
+        ],
+        [
+          383,
+          103
+        ],
+        [
+          365,
+          92
+        ],
+        [
+          357,
+          89
+        ],
+        [
+          351,
+          84
+        ],
+        [
+          327,
+          74
+        ],
+        [
+          310,
+          71
+        ],
+        [
+          301,
+          72
+        ],
+        [
+          300,
+          78
+        ],
+        [
+          296,
+          80
+        ],
+        [
+          294,
+          78
+        ],
+        [
+          294,
+          72
+        ],
+        [
+          287,
+          70
+        ],
+        [
+          274,
+          70
+        ],
+        [
+          262,
+          68
+        ],
+        [
+          220,
+          47
+        ],
+        [
+          203,
+          47
+        ],
+        [
+          197,
+          44
+        ],
+        [
+          185,
+          44
+        ],
+        [
+          178,
+          46
+        ],
+        [
+          174,
+          50
+        ],
+        [
+          167,
+          50
+        ],
+        [
+          162,
+          52
+        ],
+        [
+          153,
+          60
+        ],
+        [
+          144,
+          75
+        ],
+        [
+          140,
+          89
+        ],
+        [
+          140,
+          110
+        ],
+        [
+          133,
+          121
+        ],
+        [
+          126,
+          141
+        ],
+        [
+          125,
+          148
+        ],
+        [
+          118,
+          160
+        ]
+      ],
+      "after": [
+        [
+          110,
+          188
+        ],
+        [
+          111,
+          201
+        ],
+        [
+          120,
+          221
+        ],
+        [
+          128,
+          231
+        ],
+        [
+          142,
+          240
+        ],
+        [
+          148,
+          246
+        ],
+        [
+          159,
+          251
+        ],
+        [
+          164,
+          251
+        ],
+        [
+          167,
+          246
+        ],
+        [
+          170,
+          246
+        ],
+        [
+          170,
+          254
+        ],
+        [
+          174,
+          258
+        ],
+        [
+          182,
+          262
+        ],
+        [
+          192,
+          265
+        ],
+        [
+          211,
+          274
+        ],
+        [
+          220,
+          272
+        ],
+        [
+          226,
+          276
+        ],
+        [
+          238,
+          277
+        ],
+        [
+          249,
+          275
+        ],
+        [
+          256,
+          270
+        ],
+        [
+          267,
+          266
+        ],
+        [
+          288,
+          247
+        ],
+        [
+          305,
+          237
+        ],
+        [
+          314,
+          235
+        ],
+        [
+          370,
+          234
+        ],
+        [
+          395,
+          228
+        ],
+        [
+          415,
+          217
+        ],
+        [
+          428,
+          205
+        ],
+        [
+          435,
+          193
+        ],
+        [
+          437,
+          184
+        ],
+        [
+          434,
+          178
+        ],
+        [
+          435,
+          164
+        ],
+        [
+          431,
+          152
+        ],
+        [
+          427,
+          144
+        ],
+        [
+          415,
+          129
+        ],
+        [
+          407,
+          121
+        ],
+        [
+          393,
+          112
+        ],
+        [
+          383,
+          103
+        ],
+        [
+          365,
+          92
+        ],
+        [
+          357,
+          89
+        ],
+        [
+          351,
+          84
+        ],
+        [
+          327,
+          74
+        ],
+        [
+          310,
+          71
+        ],
+        [
+          301,
+          72
+        ],
+        [
+          300,
+          78
+        ],
+        [
+          296,
+          80
+        ],
+        [
+          294,
+          78
+        ],
+        [
+          294,
+          72
+        ],
+        [
+          287,
+          70
+        ],
+        [
+          274,
+          70
+        ],
+        [
+          262,
+          68
+        ],
+        [
+          220,
+          47
+        ],
+        [
+          203,
+          47
+        ],
+        [
+          197,
+          44
+        ],
+        [
+          185,
+          44
+        ],
+        [
+          178,
+          46
+        ],
+        [
+          174,
+          50
+        ],
+        [
+          167,
+          50
+        ],
+        [
+          162,
+          52
+        ],
+        [
+          153,
+          60
+        ],
+        [
+          144,
+          75
+        ],
+        [
+          140,
+          89
+        ],
+        [
+          140,
+          110
+        ],
+        [
+          133,
+          121
+        ],
+        [
+          126,
+          141
+        ],
+        [
+          125,
+          148
+        ],
+        [
+          118,
+          160
+        ]
+      ]
+    },
+    {
+      "type": "pause",
+      "at": "2026-12-29T08:14:33.850Z",
+      "stage": 1,
+      "stage_seconds": 0.22360000002384187,
+      "reason": "manual"
+    },
+    {
+      "type": "resume",
+      "at": "2026-12-29T08:14:33.914Z",
+      "stage": 1,
+      "stage_seconds": 0.22370000004768373
+    },
+    {
+      "type": "end_stage1",
+      "at": "2026-12-29T08:14:33.930Z",
+      "stage": 1,
+      "stage_seconds": 0.24030000007152558,
+      "final_vertices": [
+        [
+          110,
+          188
+        ],
+        [
+          111,
+          201
+        ],
+        [
+          120,
+          221
+        ],
+        [
+          128,
+          231
+        ],
+        [
+          142,
+          240
+        ],
+        [
+          148,
+          246
+        ],
+        [
+          159,
+          251
+        ],
+        [
+          164,
+          251
+        ],
+        [
+          167,
+          246
+        ],
+        [
+          170,
+          246
+        ],
+        [
+          170,
+          254
+        ],
+        [
+          174,
+          258
+        ],
+        [
+          182,
+          262
+        ],
+        [
+          192,
+          265
+        ],
+        [
+          211,
+          274
+        ],
+        [
+          220,
+          272
+        ],
+        [
+          226,
+          276
+        ],
+        [
+          238,
+          277
+        ],
+        [
+          249,
+          275
+        ],
+        [
+          256,
+          270
+        ],
+        [
+          267,
+          266
+        ],
+        [
+          288,
+          247
+        ],
+        [
+          305,
+          237
+        ],
+        [
+          314,
+          235
+        ],
+        [
+          370,
+          234
+        ],
+        [
+          395,
+          228
+        ],
+        [
+          415,
+          217
+        ],
+        [
+          428,
+          205
+        ],
+        [
+          435,
+          193
+        ],
+        [
+          437,
+          184
+        ],
+        [
+          434,
+          178
+        ],
+        [
+          435,
+          164
+        ],
+        [
+          431,
+          152
+        ],
+        [
+          427,
+          144
+        ],
+        [
+          415,
+          129
+        ],
+        [
+          407,
+          121
+        ],
+        [
+          393,
+          112
+        ],
+        [
+          383,
+          103
+        ],
+        [
+          365,
+          92
+        ],
+        [
+          357,
+          89
+        ],
+        [
+          351,
+          84
+        ],
+        [
+          327,
+          74
+        ],
+        [
+          310,
+          71
+        ],
+        [
+          301,
+          72
+        ],
+        [
+          300,
+          78
+        ],
+        [
+          296,
+          80
+        ],
+        [
+          294,
+          78
+        ],
+        [
+          294,
+          72
+        ],
+        [
+          287,
+          70
+        ],
+        [
+          274,
+          70
+        ],
+        [
+          262,
+          68
+        ],
+        [
+          220,
+          47
+        ],
+        [
+          203,
+          47
+        ],
+        [
+          197,
+          44
+        ],
+        [
+          185,
+          44
+        ],
+        [
+          178,
+          46
+        ],
+        [
+          174,
+          50
+        ],
+        [
+          167,
+          50
+        ],
+        [
+          162,
+          52
+        ],
+        [
+          153,
+          60
+        ],
+        [
+          144,
+          75
+        ],
+        [
+          140,
+          89
+        ],
+        [
+          140,
+          110
+        ],
+        [
+          133,
+          121
+        ],
+        [
+          126,
+          141
+        ],
+        [
+          125,
+          148
+        ],
+        [
+          118,
+          160
+        ]
+      ]
+    },
+    {
+      "type": "start_stage2",
+      "at": "2026-12-29T08:14:33.931Z",
+      "stage": 2,
+      "stage_seconds": 0,
+      "queue_ids": [
+        "96",
+        "60",
+        "88",
+        "23",
+        "15",
+        "19",
+        "38",
+        "30",
+        "98",
+        "82",
+        "53",
+        "40",
+        "80",
+        "28",
+        "58",
+        "86",
+        "102",
+        "33",
+        "89",
+        "43",
+        "93",
+        "16",
+        "69"
+      ]
+    },
+    {
+      "type": "decision",
+      "at": "2026-12-29T08:14:33.997Z",
+      "stage": 2,
+      "stage_seconds": 0.066,
+      "id": "96",
+      "initial": 0,
+      "final": 2,
+      "active_seconds": 0.06579999995231628,
+      "display": {
+        "center_px": [
+          219,
+          272
+        ],
+        "channels": {
+          "panck": {
+            "brightness": 0,
+            "contrast": 100,
+            "raw_window": [
+              240,
+              47857
+            ]
+          },
+          "cd8": {
+            "brightness": 0,
+            "contrast": 100,
+            "raw_window": [
+              240,
+              47080
+            ]
+          },
+          "dapi": {
+            "brightness": 0,
+            "contrast": 100,
+            "raw_window": [
+              240,
+              41036
+            ]
+          }
+        },
+        "zoom": 3,
+        "overlay_visible": false,
+        "overlay_opacity": 0.35
+      }
+    },
+    {
+      "type": "undo_decision",
+      "at": "2026-12-29T08:14:33.999Z",
+      "stage": 2,
+      "stage_seconds": 0.06759999990463257,
+      "id": "96",
+      "retracted": 2,
+      "restored": 0
+    },
+    {
+      "type": "flash_cd8_on",
+      "at": "2026-12-29T08:14:34.003Z",
+      "stage": 2,
+      "stage_seconds": 0.072
+    },
+    {
+      "type": "flash_cd8_off",
+      "at": "2026-12-29T08:14:34.049Z",
+      "stage": 2,
+      "stage_seconds": 0.11759999990463257
+    },
+    {
+      "type": "decision",
+      "at": "2026-12-29T08:14:34.063Z",
+      "stage": 2,
+      "stage_seconds": 0.13229999995231628,
+      "id": "96",
+      "initial": 0,
+      "final": 1,
+      "active_seconds": 0.06470000004768371,
+      "display": {
+        "center_px": [
+          219,
+          272
+        ],
+        "channels": {
+          "panck": {
+            "brightness": 0,
+            "contrast": 100,
+            "raw_window": [
+              240,
+              47857
+            ]
+          },
+          "cd8": {
+            "brightness": 0,
+            "contrast": 100,
+            "raw_window": [
+              240,
+              47080
+            ]
+          },
+          "dapi": {
+            "brightness": 0,
+            "contrast": 100,
+            "raw_window": [
+              240,
+              41036
+            ]
+          }
+        },
+        "zoom": 3,
+        "overlay_visible": false,
+        "overlay_opacity": 0.35
+      }
+    },
+    {
+      "type": "decision",
+      "at": "2026-12-29T08:14:34.130Z",
+      "stage": 2,
+      "stage_seconds": 0.19909999990463256,
+      "id": "60",
+      "initial": 0,
+      "final": 0,
+      "active_seconds": 0.06679999995231628,
+      "display": {
+        "center_px": [
+          435,
+          176
+        ],
+        "channels": {
+          "panck": {
+            "brightness": 0,
+            "contrast": 100,
+            "raw_window": [
+              240,
+              47857
+            ]
+          },
+          "cd8": {
+            "brightness": 0,
+            "contrast": 100,
+            "raw_window": [
+              240,
+              47080
+            ]
+          },
+          "dapi": {
+            "brightness": 0,
+            "contrast": 100,
+            "raw_window": [
+              240,
+              41036
+            ]
+          }
+        },
+        "zoom": 3,
+        "overlay_visible": false,
+        "overlay_opacity": 0.35
+      }
+    },
+    {
+      "type": "decision",
+      "at": "2026-12-29T08:14:34.196Z",
+      "stage": 2,
+      "stage_seconds": 0.2652999999523163,
+      "id": "88",
+      "initial": 0,
+      "final": 2,
+      "active_seconds": 0.06610000002384187,
+      "display": {
+        "center_px": [
+          168,
+          249
+        ],
+        "channels": {
+          "panck": {
+            "brightness": 0,
+            "contrast": 100,
+            "raw_window": [
+              240,
+              47857
+            ]
+          },
+          "cd8": {
+            "brightness": 0,
+            "contrast": 100,
+            "raw_window": [
+              240,
+              47080
+            ]
+          },
+          "dapi": {
+            "brightness": 0,
+            "contrast": 100,
+            "raw_window": [
+              240,
+              41036
+            ]
+          }
+        },
+        "zoom": 3,
+        "overlay_visible": false,
+        "overlay_opacity": 0.35
+      }
+    },
+    {
+      "type": "decision",
+      "at": "2026-12-29T08:14:34.253Z",
+      "stage": 2,
+      "stage_seconds": 0.3221999999284744,
+      "id": "23",
+      "initial": 1,
+      "final": 0,
+      "active_seconds": 0.05689999997615813,
+      "display": {
+        "center_px": [
+          297,
+          77
+        ],
+        "channels": {
+          "panck": {
+            "brightness": 0,
+            "contrast": 100,
+            "raw_window": [
+              240,
+              47857
+            ]
+          },
+          "cd8": {
+            "brightness": 0,
+            "contrast": 100,
+            "raw_window": [
+              240,
+              47080
+            ]
+          },
+          "dapi": {
+            "brightness": 0,
+            "contrast": 100,
+            "raw_window": [
+              240,
+              41036
+            ]
+          }
+        },
+        "zoom": 3,
+        "overlay_visible": false,
+        "overlay_opacity": 0.35
+      }
+    },
+    {
+      "type": "decision",
+      "at": "2026-12-29T08:14:34.253Z",
+      "stage": 2,
+      "stage_seconds": 0.32259999990463256,
+      "id": "15",
+      "initial": 0,
+      "final": 0,
+      "active_seconds": 0.00040000009536744763,
+      "display": {
+        "center_px": [
+          172,
+          47
+        ],
+        "channels": {
+          "panck": {
+            "brightness": 0,
+            "contrast": 100,
+            "raw_window": [
+              240,
+              47857
+            ]
+          },
+          "cd8": {
+            "brightness": 0,
+            "contrast": 100,
+            "raw_window": [
+              240,
+              47080
+            ]
+          },
+          "dapi": {
+            "brightness": 0,
+            "contrast": 100,
+            "raw_window": [
+              240,
+              41036
+            ]
+          }
+        },
+        "zoom": 3,
+        "overlay_visible": false,
+        "overlay_opacity": 0.35
+      }
+    },
+    {
+      "type": "decision",
+      "at": "2026-12-29T08:14:34.254Z",
+      "stage": 2,
+      "stage_seconds": 0.32309999990463256,
+      "id": "19",
+      "initial": 1,
+      "final": 1,
+      "active_seconds": 0.0005000000000000004,
+      "display": {
+        "center_px": [
+          205,
+          50
+        ],
+        "channels": {
+          "panck": {
+            "brightness": 0,
+            "contrast": 100,
+            "raw_window": [
+              240,
+              47857
+            ]
+          },
+          "cd8": {
+            "brightness": 0,
+            "contrast": 100,
+            "raw_window": [
+              240,
+              47080
+            ]
+          },
+          "dapi": {
+            "brightness": 0,
+            "contrast": 100,
+            "raw_window": [
+              240,
+              41036
+            ]
+          }
+        },
+        "zoom": 3,
+        "overlay_visible": false,
+        "overlay_opacity": 0.35
+      }
+    },
+    {
+      "type": "decision",
+      "at": "2026-12-29T08:14:34.254Z",
+      "stage": 2,
+      "stage_seconds": 0.32339999997615815,
+      "id": "38",
+      "initial": 1,
+      "final": 1,
+      "active_seconds": 0.00039999997615813854,
+      "display": {
+        "center_px": [
+          136,
+          110
+        ],
+        "channels": {
+          "panck": {
+            "brightness": 0,
+            "contrast": 100,
+            "raw_window": [
+              240,
+              47857
+            ]
+          },
+          "cd8": {
+            "brightness": 0,
+            "contrast": 100,
+            "raw_window": [
+              240,
+              47080
+            ]
+          },
+          "dapi": {
+            "brightness": 0,
+            "contrast": 100,
+            "raw_window": [
+              240,
+              41036
+            ]
+          }
+        },
+        "zoom": 3,
+        "overlay_visible": false,
+        "overlay_opacity": 0.35
+      }
+    },
+    {
+      "type": "decision",
+      "at": "2026-12-29T08:14:34.255Z",
+      "stage": 2,
+      "stage_seconds": 0.3236999999284744,
+      "id": "30",
+      "initial": 1,
+      "final": 1,
+      "active_seconds": 0.00029999995231627663,
+      "display": {
+        "center_px": [
+          358,
+          85
+        ],
+        "channels": {
+          "panck": {
+            "brightness": 0,
+            "contrast": 100,
+            "raw_window": [
+              240,
+              47857
+            ]
+          },
+          "cd8": {
+            "brightness": 0,
+            "contrast": 100,
+            "raw_window": [
+              240,
+              47080
+            ]
+          },
+          "dapi": {
+            "brightness": 0,
+            "contrast": 100,
+            "raw_window": [
+              240,
+              41036
+            ]
+          }
+        },
+        "zoom": 3,
+        "overlay_visible": false,
+        "overlay_opacity": 0.35
+      }
+    },
+    {
+      "type": "decision",
+      "at": "2026-12-29T08:14:34.255Z",
+      "stage": 2,
+      "stage_seconds": 0.324,
+      "id": "98",
+      "initial": 0,
+      "final": 0,
+      "active_seconds": 0.0003000000715255857,
+      "display": {
+        "center_px": [
+          258,
+          274
+        ],
+        "channels": {
+          "panck": {
+            "brightness": 0,
+            "contrast": 100,
+            "raw_window": [
+              240,
+              47857
+            ]
+          },
+          "cd8": {
+            "brightness": 0,
+            "contrast": 100,
+            "raw_window": [
+              240,
+              47080
+            ]
+          },
+          "dapi": {
+            "brightness": 0,
+            "contrast": 100,
+            "raw_window": [
+              240,
+              41036
+            ]
+          }
+        },
+        "zoom": 3,
+        "overlay_visible": false,
+        "overlay_opacity": 0.35
+      }
+    },
+    {
+      "type": "decision",
+      "at": "2026-12-29T08:14:34.255Z",
+      "stage": 2,
+      "stage_seconds": 0.3242999999523163,
+      "id": "82",
+      "initial": 0,
+      "final": 0,
+      "active_seconds": 0.00029999995231627663,
+      "display": {
+        "center_px": [
+          140,
+          245
+        ],
+        "channels": {
+          "panck": {
+            "brightness": 0,
+            "contrast": 100,
+            "raw_window": [
+              240,
+              47857
+            ]
+          },
+          "cd8": {
+            "brightness": 0,
+            "contrast": 100,
+            "raw_window": [
+              240,
+              47080
+            ]
+          },
+          "dapi": {
+            "brightness": 0,
+            "contrast": 100,
+            "raw_window": [
+              240,
+              41036
+            ]
+          }
+        },
+        "zoom": 3,
+        "overlay_visible": false,
+        "overlay_opacity": 0.35
+      }
+    },
+    {
+      "type": "decision",
+      "at": "2026-12-29T08:14:34.256Z",
+      "stage": 2,
+      "stage_seconds": 0.32459999990463256,
+      "id": "53",
+      "initial": 0,
+      "final": 1,
+      "active_seconds": 0.00029999995231627663,
+      "display": {
+        "center_px": [
+          120,
+          146
+        ],
+        "channels": {
+          "panck": {
+            "brightness": 0,
+            "contrast": 100,
+            "raw_window": [
+              240,
+              47857
+            ]
+          },
+          "cd8": {
+            "brightness": 0,
+            "contrast": 100,
+            "raw_window": [
+              240,
+              47080
+            ]
+          },
+          "dapi": {
+            "brightness": 0,
+            "contrast": 100,
+            "raw_window": [
+              240,
+              41036
+            ]
+          }
+        },
+        "zoom": 3,
+        "overlay_visible": false,
+        "overlay_opacity": 0.35
+      }
+    },
+    {
+      "type": "decision",
+      "at": "2026-12-29T08:14:34.256Z",
+      "stage": 2,
+      "stage_seconds": 0.3247999999523163,
+      "id": "40",
+      "initial": 1,
+      "final": 1,
+      "active_seconds": 0.00020000004768372381,
+      "display": {
+        "center_px": [
+          412,
+          114
+        ],
+        "channels": {
+          "panck": {
+            "brightness": 0,
+            "contrast": 100,
+            "raw_window": [
+              240,
+              47857
+            ]
+          },
+          "cd8": {
+            "brightness": 0,
+            "contrast": 100,
+            "raw_window": [
+              240,
+              47080
+            ]
+          },
+          "dapi": {
+            "brightness": 0,
+            "contrast": 100,
+            "raw_window": [
+              240,
+              41036
+            ]
+          }
+        },
+        "zoom": 3,
+        "overlay_visible": false,
+        "overlay_opacity": 0.35
+      }
+    },
+    {
+      "type": "decision",
+      "at": "2026-12-29T08:14:34.256Z",
+      "stage": 2,
+      "stage_seconds": 0.32509999990463256,
+      "id": "80",
+      "initial": 0,
+      "final": 0,
+      "active_seconds": 0.00029999995231627663,
+      "display": {
+        "center_px": [
+          278,
+          243
+        ],
+        "channels": {
+          "panck": {
+            "brightness": 0,
+            "contrast": 100,
+            "raw_window": [
+              240,
+              47857
+            ]
+          },
+          "cd8": {
+            "brightness": 0,
+            "contrast": 100,
+            "raw_window": [
+              240,
+              47080
+            ]
+          },
+          "dapi": {
+            "brightness": 0,
+            "contrast": 100,
+            "raw_window": [
+              240,
+              41036
+            ]
+          }
+        },
+        "zoom": 3,
+        "overlay_visible": false,
+        "overlay_opacity": 0.35
+      }
+    },
+    {
+      "type": "decision",
+      "at": "2026-12-29T08:14:34.256Z",
+      "stage": 2,
+      "stage_seconds": 0.3252999999523163,
+      "id": "28",
+      "initial": 0,
+      "final": 0,
+      "active_seconds": 0.00020000004768372381,
+      "display": {
+        "center_px": [
+          153,
+          81
+        ],
+        "channels": {
+          "panck": {
+            "brightness": 0,
+            "contrast": 100,
+            "raw_window": [
+              240,
+              47857
+            ]
+          },
+          "cd8": {
+            "brightness": 0,
+            "contrast": 100,
+            "raw_window": [
+              240,
+              47080
+            ]
+          },
+          "dapi": {
+            "brightness": 0,
+            "contrast": 100,
+            "raw_window": [
+              240,
+              41036
+            ]
+          }
+        },
+        "zoom": 3,
+        "overlay_visible": false,
+        "overlay_opacity": 0.35
+      }
+    },
+    {
+      "type": "decision",
+      "at": "2026-12-29T08:14:34.256Z",
+      "stage": 2,
+      "stage_seconds": 0.3255,
+      "id": "58",
+      "initial": 0,
+      "final": 0,
+      "active_seconds": 0.00020000004768372381,
+      "display": {
+        "center_px": [
+          419,
+          153
+        ],
+        "channels": {
+          "panck": {
+            "brightness": 0,
+            "contrast": 100,
+            "raw_window": [
+              240,
+              47857
+            ]
+          },
+          "cd8": {
+            "brightness": 0,
+            "contrast": 100,
+            "raw_window": [
+              240,
+              47080
+            ]
+          },
+          "dapi": {
+            "brightness": 0,
+            "contrast": 100,
+            "raw_window": [
+              240,
+              41036
+            ]
+          }
+        },
+        "zoom": 3,
+        "overlay_visible": false,
+        "overlay_opacity": 0.35
+      }
+    },
+    {
+      "type": "decision",
+      "at": "2026-12-29T08:14:34.257Z",
+      "stage": 2,
+      "stage_seconds": 0.3257999999523163,
+      "id": "86",
+      "initial": 0,
+      "final": 0,
+      "active_seconds": 0.00029999995231627663,
+      "display": {
+        "center_px": [
+          340,
+          248
+        ],
+        "channels": {
+          "panck": {
+            "brightness": 0,
+            "contrast": 100,
+            "raw_window": [
+              240,
+              47857
+            ]
+          },
+          "cd8": {
+            "brightness": 0,
+            "contrast": 100,
+            "raw_window": [
+              240,
+              47080
+            ]
+          },
+          "dapi": {
+            "brightness": 0,
+            "contrast": 100,
+            "raw_window": [
+              240,
+              41036
+            ]
+          }
+        },
+        "zoom": 3,
+        "overlay_visible": false,
+        "overlay_opacity": 0.35
+      }
+    },
+    {
+      "type": "decision",
+      "at": "2026-12-29T08:14:34.257Z",
+      "stage": 2,
+      "stage_seconds": 0.326,
+      "id": "102",
+      "initial": 0,
+      "final": 0,
+      "active_seconds": 0.00020000004768372381,
+      "display": {
+        "center_px": [
+          194,
+          281
+        ],
+        "channels": {
+          "panck": {
+            "brightness": 0,
+            "contrast": 100,
+            "raw_window": [
+              240,
+              47857
+            ]
+          },
+          "cd8": {
+            "brightness": 0,
+            "contrast": 100,
+            "raw_window": [
+              240,
+              47080
+            ]
+          },
+          "dapi": {
+            "brightness": 0,
+            "contrast": 100,
+            "raw_window": [
+              240,
+              41036
+            ]
+          }
+        },
+        "zoom": 3,
+        "overlay_visible": false,
+        "overlay_opacity": 0.35
+      }
+    },
+    {
+      "type": "decision",
+      "at": "2026-12-29T08:14:34.257Z",
+      "stage": 2,
+      "stage_seconds": 0.3261999999284744,
+      "id": "33",
+      "initial": 0,
+      "final": 1,
+      "active_seconds": 0.00009999990463255282,
+      "display": {
+        "center_px": [
+          318,
+          87
+        ],
+        "channels": {
+          "panck": {
+            "brightness": 0,
+            "contrast": 100,
+            "raw_window": [
+              240,
+              47857
+            ]
+          },
+          "cd8": {
+            "brightness": 0,
+            "contrast": 100,
+            "raw_window": [
+              240,
+              47080
+            ]
+          },
+          "dapi": {
+            "brightness": 0,
+            "contrast": 100,
+            "raw_window": [
+              240,
+              41036
+            ]
+          }
+        },
+        "zoom": 3,
+        "overlay_visible": false,
+        "overlay_opacity": 0.35
+      }
+    },
+    {
+      "type": "decision",
+      "at": "2026-12-29T08:14:34.257Z",
+      "stage": 2,
+      "stage_seconds": 0.32639999997615815,
+      "id": "89",
+      "initial": 1,
+      "final": 1,
+      "active_seconds": 0.0003000000715255857,
+      "display": {
+        "center_px": [
+          197,
+          250
+        ],
+        "channels": {
+          "panck": {
+            "brightness": 0,
+            "contrast": 100,
+            "raw_window": [
+              240,
+              47857
+            ]
+          },
+          "cd8": {
+            "brightness": 0,
+            "contrast": 100,
+            "raw_window": [
+              240,
+              47080
+            ]
+          },
+          "dapi": {
+            "brightness": 0,
+            "contrast": 100,
+            "raw_window": [
+              240,
+              41036
+            ]
+          }
+        },
+        "zoom": 3,
+        "overlay_visible": false,
+        "overlay_opacity": 0.35
+      }
+    },
+    {
+      "type": "decision",
+      "at": "2026-12-29T08:14:34.258Z",
+      "stage": 2,
+      "stage_seconds": 0.32659999990463257,
+      "id": "43",
+      "initial": 0,
+      "final": 0,
+      "active_seconds": 0.00019999992847441472,
+      "display": {
+        "center_px": [
+          374,
+          119
+        ],
+        "channels": {
+          "panck": {
+            "brightness": 0,
+            "contrast": 100,
+            "raw_window": [
+              240,
+              47857
+            ]
+          },
+          "cd8": {
+            "brightness": 0,
+            "contrast": 100,
+            "raw_window": [
+              240,
+              47080
+            ]
+          },
+          "dapi": {
+            "brightness": 0,
+            "contrast": 100,
+            "raw_window": [
+              240,
+              41036
+            ]
+          }
+        },
+        "zoom": 3,
+        "overlay_visible": false,
+        "overlay_opacity": 0.35
+      }
+    },
+    {
+      "type": "decision",
+      "at": "2026-12-29T08:14:34.258Z",
+      "stage": 2,
+      "stage_seconds": 0.32689999997615815,
+      "id": "93",
+      "initial": 0,
+      "final": 0,
+      "active_seconds": 0.0003000000715255857,
+      "display": {
+        "center_px": [
+          290,
+          270
+        ],
+        "channels": {
+          "panck": {
+            "brightness": 0,
+            "contrast": 100,
+            "raw_window": [
+              240,
+              47857
+            ]
+          },
+          "cd8": {
+            "brightness": 0,
+            "contrast": 100,
+            "raw_window": [
+              240,
+              47080
+            ]
+          },
+          "dapi": {
+            "brightness": 0,
+            "contrast": 100,
+            "raw_window": [
+              240,
+              41036
+            ]
+          }
+        },
+        "zoom": 3,
+        "overlay_visible": false,
+        "overlay_opacity": 0.35
+      }
+    },
+    {
+      "type": "decision",
+      "at": "2026-12-29T08:14:34.258Z",
+      "stage": 2,
+      "stage_seconds": 0.32709999990463257,
+      "id": "16",
+      "initial": 1,
+      "final": 1,
+      "active_seconds": 0.00019999992847441472,
+      "display": {
+        "center_px": [
+          266,
+          48
+        ],
+        "channels": {
+          "panck": {
+            "brightness": 0,
+            "contrast": 100,
+            "raw_window": [
+              240,
+              47857
+            ]
+          },
+          "cd8": {
+            "brightness": 0,
+            "contrast": 100,
+            "raw_window": [
+              240,
+              47080
+            ]
+          },
+          "dapi": {
+            "brightness": 0,
+            "contrast": 100,
+            "raw_window": [
+              240,
+              41036
+            ]
+          }
+        },
+        "zoom": 3,
+        "overlay_visible": false,
+        "overlay_opacity": 0.35
+      }
+    },
+    {
+      "type": "decision",
+      "at": "2026-12-29T08:14:34.258Z",
+      "stage": 2,
+      "stage_seconds": 0.3272999999523163,
+      "id": "69",
+      "initial": 0,
+      "final": 0,
+      "active_seconds": 0.00020000004768372381,
+      "display": {
+        "center_px": [
+          385,
+          210
+        ],
+        "channels": {
+          "panck": {
+            "brightness": 0,
+            "contrast": 100,
+            "raw_window": [
+              240,
+              47857
+            ]
+          },
+          "cd8": {
+            "brightness": 0,
+            "contrast": 100,
+            "raw_window": [
+              240,
+              47080
+            ]
+          },
+          "dapi": {
+            "brightness": 0,
+            "contrast": 100,
+            "raw_window": [
+              240,
+              41036
+            ]
+          }
+        },
+        "zoom": 3,
+        "overlay_visible": false,
+        "overlay_opacity": 0.35
+      }
+    },
+    {
+      "type": "finish_stage2",
+      "at": "2026-12-29T08:14:34.274Z",
+      "stage": 2,
+      "stage_seconds": 0.3432999999523163
+    }
+  ]
+}

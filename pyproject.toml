@@ -1,0 +1,47 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lab-bridge"
+version = "0.1.0"
+description = "Offline review of registered PanCK, CD8 and DAPI fields with an ImageJ channel handoff"
+readme = "lab_bridge/README.md"
+requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{name = "ImageJ ZH Lab Bridge contributors"}]
+keywords = ["imagej", "immunofluorescence", "microscopy", "offline-review"]
+dependencies = [
+    "numpy>=1.26,<3",
+    "scipy>=1.11,<2",
+    "opencv-python-headless>=4.9,<6",
+    "pillow>=10,<14",
+    "tifffile>=2024.2.12",
+]
+
+[project.optional-dependencies]
+cyto3 = ["cellpose==3.1.1.1", "numpy>=1.26,<2.1", "numba>=0.60", "torch>=2.1"]
+codecs = ["imagecodecs"]
+dev = ["ruff>=0.12", "setuptools>=77", "wheel", "Markdown>=3.7,<4"]
+
+[project.scripts]
+lab-bridge = "lab_bridge.__main__:main"
+
+[tool.setuptools]
+packages = ["lab_bridge"]
+include-package-data = false
+
+[tool.setuptools.package-data]
+lab_bridge = ["studio_template.tpl"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I"]
+ignore = ["E731"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["build", "check_repo", "lab_bridge", "render_docs"]
