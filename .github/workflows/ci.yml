@@ -1,0 +1,70 @@
+name: Build and verify
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  package:
+    name: ${{ matrix.os }} / Python ${{ matrix.python }}
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 25
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - os: ubuntu-latest
+            python: "3.11"
+          - os: windows-latest
+            python: "3.12"
+    env:
+      PYTHONUTF8: "1"
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-java@d1374f8ac74474200d16ef8ecee22c7ae7a51880 # v6.3.0
+        with:
+          distribution: temurin
+          java-version: "11"
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: ${{ matrix.python }}
+          cache: pip
+          cache-dependency-path: pyproject.toml
+      - name: Install test dependencies
+        run: python -m pip install ".[dev]"
+      - name: Check source tree
+        run: |
+          ruff check lab_bridge scripts tests
+          ruff format --check lab_bridge scripts tests
+          python scripts/check_repo.py
+      - name: Build, install and exercise the artifacts
+        run: python scripts/build.py --test
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        if: runner.os == 'Linux'
+        with:
+          node-version: "24"
+          cache: npm
+      - name: Check the AWT menus and offline web review
+        if: runner.os == 'Linux'
+        run: |
+          npm ci --ignore-scripts
+          npm run format:check
+          npx playwright install --with-deps chromium
+          xvfb-run -a python scripts/verify.py --gui --browser
+      - name: Save verified packages
+        if: github.event_name != 'pull_request'
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: imagej-zh-lab-bridge-${{ matrix.os }}
+          path: |
+            dist/*.zip
+            dist/*.whl
+            dist/ij.jar
+            dist/SHA256SUMS
+          if-no-files-found: error
+          retention-days: 14

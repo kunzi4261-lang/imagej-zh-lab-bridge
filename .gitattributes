@@ -8,3 +8,5 @@
 *.jar binary
 *.zip binary
 *.whl binary
+examples/simulated/*.json linguist-generated=true
+package-lock.json linguist-generated=true
