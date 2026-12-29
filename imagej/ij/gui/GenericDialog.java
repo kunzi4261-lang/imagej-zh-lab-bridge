@@ -106,8 +106,8 @@ FocusListener, ItemListener, KeyListener, AdjustmentListener, WindowListener {
 		super(parent, title, true);
 		ImageJ ij = IJ.getInstance();
 		if (ij!=null) setFont(ij.getFont());
-		okay = new Button("  OK  ");
-		cancel = new Button("Cancel");
+		okay = new ij.Chinese.Button("  OK  ");
+		cancel = new ij.Chinese.Button("Cancel");
 		if (Prefs.blackCanvas) {
 			setForeground(SystemColor.controlText);
 			setBackground(SystemColor.control);
@@ -223,7 +223,7 @@ FocusListener, ItemListener, KeyListener, AdjustmentListener, WindowListener {
 	private Label makeLabel(String label) {
 		if (IJ.isMacintosh())
 			label += " ";
-		return new Label(label);
+		return new Label(ij.Chinese.text(label));
 	}
 
 	/** Saves the label for given component, for macro recording and for accessing the component in macros. */
@@ -339,7 +339,7 @@ FocusListener, ItemListener, KeyListener, AdjustmentListener, WindowListener {
 		TextField text = (TextField)stringField.lastElement();
 		GridBagLayout layout = (GridBagLayout)getLayout();
 		GridBagConstraints constraints = layout.getConstraints(text);
-		Button button = new TrimmedButton("Browse",IJ.isMacOSX()?10:0);
+		Button button = new TrimmedButton(ij.Chinese.text("Browse"),IJ.isMacOSX()?10:0);
 		BrowseButtonListener listener = new BrowseButtonListener(label, text, "dir");
 		button.addActionListener(listener);
 		Panel panel = new Panel();
@@ -371,7 +371,7 @@ FocusListener, ItemListener, KeyListener, AdjustmentListener, WindowListener {
 		TextField text = (TextField)stringField.lastElement();
 		GridBagLayout layout = (GridBagLayout)getLayout();
 		GridBagConstraints constraints = layout.getConstraints(text);
-		Button button = new TrimmedButton("Browse",IJ.isMacOSX()?10:0);
+		Button button = new TrimmedButton(ij.Chinese.text("Browse"),IJ.isMacOSX()?10:0);
 		BrowseButtonListener listener = new BrowseButtonListener(label, text, "file");
 		button.addActionListener(listener);
 		Panel panel = new Panel();
@@ -392,7 +392,7 @@ FocusListener, ItemListener, KeyListener, AdjustmentListener, WindowListener {
 	public void addButton(String label, ActionListener listener) {
 		if (GraphicsEnvironment.isHeadless())
 			return;
-		Button button = new Button(label);
+		Button button = new ij.Chinese.Button(label);
 		button.addActionListener(listener);
 		button.addKeyListener(this);		
 		GridBagLayout layout = (GridBagLayout)getLayout();
@@ -558,7 +558,7 @@ FocusListener, ItemListener, KeyListener, AdjustmentListener, WindowListener {
 		c.gridwidth = 2;
 		if (checkbox==null)
 			checkbox = new Vector(4);
-		Checkbox cb = new Checkbox(label2);
+		Checkbox cb = new ij.Chinese.Check(label2);
 		cb.setState(defaultValue);
 		cb.addItemListener(this);
 		cb.addKeyListener(this);
@@ -664,7 +664,7 @@ FocusListener, ItemListener, KeyListener, AdjustmentListener, WindowListener {
 				}
 				if (label.indexOf('_')!=-1)
 					label = label.replace('_', ' ');
-				Checkbox cb = new Checkbox(label);
+				Checkbox cb = new ij.Chinese.Check(label);
 				checkbox.addElement(cb);
 				cb.setState(defaultValues[i1]);
 				cb.addItemListener(this);
@@ -702,7 +702,7 @@ FocusListener, ItemListener, KeyListener, AdjustmentListener, WindowListener {
 		panel.setLayout(new GridLayout(rows, columns, 0, 0));
 		CheckboxGroup cg = new CheckboxGroup();
 		for (int i=0; i<n; i++) {
-			Checkbox cb = new Checkbox(items[i],cg,items[i].equals(defaultItem));
+			Checkbox cb = new ij.Chinese.Check(items[i],cg,items[i].equals(defaultItem));
 			cb.addItemListener(this);
 			panel.add(cb);
 		}
@@ -1141,7 +1141,7 @@ FocusListener, ItemListener, KeyListener, AdjustmentListener, WindowListener {
 		if (no != null)
 			no.setLabel(noLabel);
 		else if (noLabel!=null)
-			no = new Button(noLabel);
+			no = new ij.Chinese.Button(noLabel);
 	}
 
 	/** Do not display "Cancel" button. */
@@ -1912,7 +1912,7 @@ FocusListener, ItemListener, KeyListener, AdjustmentListener, WindowListener {
 	calling the DialogListeners (if any). See also: setHelpLabel.
 	*/
 	public void addHelp(String url) {
-		help = new Button(helpLabel);
+		help = new ij.Chinese.Button(helpLabel);
 		helpURL = url;
 	}
 

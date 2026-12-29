@@ -28,12 +28,13 @@ public class MessageDialog extends Dialog implements ActionListener, KeyListener
 		if (font!=null)
 			label.setFont(font);
 		else if (!IJ.isLinux())
-			label.setFont(ImageJ.SansSerif14);
+			label.setFont(Chinese.uiFont(ImageJ.SansSerif14));
 		Panel panel = new Panel();
 		panel.setLayout(new FlowLayout(FlowLayout.CENTER, 15, 15));
 		panel.add(label);
 		add("Center", panel);
-		button = new Button("  OK  ");
+		button = new Chinese.Button("  OK  ");
+		button.setFont(Chinese.uiFont(getFont()));
 		button.addActionListener(this);
 		button.addKeyListener(this);
 		panel = new Panel();

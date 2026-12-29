@@ -159,6 +159,7 @@ public class ImageJ extends Frame implements ActionListener,
 		this.applet = applet;
 		String err1 = Prefs.load(this, applet);
 		setBackground(backgroundColor);
+		if (!Boolean.getBoolean("imagej.english")) setFont(Chinese.uiFont(getFont()));
 		Menus m = new Menus(this, applet);
 		String err2 = m.addMenuBar();
 		m.installPopupMenu(this);
@@ -176,7 +177,7 @@ public class ImageJ extends Frame implements ActionListener,
 		statusBar.setBackground(backgroundColor);
 		statusLine = new JLabel();
 		double scale = Prefs.getGuiScale();
-		statusLine.setFont(new Font("SansSerif", Font.PLAIN, (int)(13*scale)));
+		statusLine.setFont(Chinese.uiFont(new Font("SansSerif", Font.PLAIN, (int)(13*scale))));
 		statusLine.addKeyListener(this);
 		statusLine.addMouseListener(this);
 		statusBar.add("Center", statusLine);
@@ -355,7 +356,7 @@ public class ImageJ extends Frame implements ActionListener,
 	public void actionPerformed(ActionEvent e) {
 		if ((e.getSource() instanceof MenuItem)) {
 			MenuItem item = (MenuItem)e.getSource();
-			String cmd = e.getActionCommand();
+			String cmd = item.getActionCommand();
 			Frame frame = WindowManager.getFrontWindow();
 			if (frame!=null && (frame instanceof Fitter)) {
 				((Fitter)frame).actionPerformed(e);
@@ -391,7 +392,7 @@ public class ImageJ extends Frame implements ActionListener,
 	public void itemStateChanged(ItemEvent e) {
 		MenuItem item = (MenuItem)e.getSource();
 		MenuComponent parent = (MenuComponent)item.getParent();
-		String cmd = e.getItem().toString();
+		String cmd = item instanceof Chinese.CheckItem ? item.getLabel() : e.getItem().toString();
 		if ("Autorun Examples".equals(cmd)) // Examples>Autorun Examples
 			Prefs.autoRunExamples = e.getStateChange()==1;
 		else if ((Menu)parent==Menus.window)
@@ -910,7 +911,7 @@ public class ImageJ extends Frame implements ActionListener,
 	public void resize() {
 		double scale = Prefs.getGuiScale();
 		toolbar.init();
-		statusLine.setFont(new Font("SansSerif", Font.PLAIN, (int)(13*scale)));
+		statusLine.setFont(Chinese.uiFont(new Font("SansSerif", Font.PLAIN, (int)(13*scale))));
 		progressBar.init((int)(ProgressBar.WIDTH*scale), (int)(ProgressBar.HEIGHT*scale));
 		pack();
 	}

@@ -116,7 +116,7 @@ public class Menus {
 		addPlugInItem(openSamples, "Cache Sample Images ", "ij.plugin.URLOpener(\"cache\")", 0, false);
 		addOpenRecentSubMenu(file);
 		Menu importMenu = getMenu("File>Import", true);		
-		Menu showFolderMenu = new Menu("Show Folder");
+		Menu showFolderMenu = new Chinese.Menu("Show Folder");
 		fixFontSize(showFolderMenu);
 		file.add(showFolderMenu);
 		addPlugInItem(showFolderMenu, "Image", "ij.plugin.SimpleCommands(\"showdirImage\")", 0, false);
@@ -161,7 +161,7 @@ public class Menus {
 			gray32Item = addCheckboxItem(imageType, "32-bit", "ij.plugin.Converter(\"32-bit\")");
 			color256Item = addCheckboxItem(imageType, "8-bit Color", "ij.plugin.Converter(\"8-bit Color\")");
 			colorRGBItem = addCheckboxItem(imageType, "RGB Color", "ij.plugin.Converter(\"RGB Color\")");
-			imageType.add(new MenuItem("-"));
+			imageType.add(new Chinese.Item("-"));
 			RGBStackItem = addCheckboxItem(imageType, "RGB Stack", "ij.plugin.Converter(\"RGB Stack\")");
 			HSBStackItem = addCheckboxItem(imageType, "HSB Stack", "ij.plugin.Converter(\"HSB Stack\")");
 			HSB32Item = addCheckboxItem(imageType, "HSB (32-bit)", "ij.plugin.Converter(\"HSB (32-bit)\")");
@@ -265,7 +265,7 @@ public class Menus {
 		addPlugInItem(file, "Quit", "ij.plugin.Commands(\"quit\")", 0, false);
 
 		//System.out.println("MenuBar.setFont: "+fontSize+" "+scale+"  "+getFont());
-		if (fontSize!=0 || scale>1.0)
+		if (fontSize!=0 || scale>1.0 || !Boolean.getBoolean("imagej.english"))
 			mbar.setFont(getFont());
 		if (ij!=null) {
 			ij.setMenuBar(mbar);
@@ -284,8 +284,8 @@ public class Menus {
 	}
 	
 	public static Menu getExamplesMenu(ActionListener listener) {
-		Menu menu = new Menu("Examples");
-		Menu submenu = new Menu("Plots");
+		Menu menu = new Chinese.Menu("Examples");
+		Menu submenu = new Chinese.Menu("Plots");
 		addExample(submenu, "Example Plot", "Example_Plot_.ijm");
 		addExample(submenu, "Semi-log Plot", "Semi-log_Plot_.ijm");
 		addExample(submenu, "Arrow Plot", "Arrow_Plot_.ijm");
@@ -303,7 +303,7 @@ public class Menus {
 		submenu.addActionListener(listener);
 		menu.add(submenu);
 		
-		submenu = new Menu("Tools");
+		submenu = new Chinese.Menu("Tools");
 		addExample(submenu, "Annular Selection", "Annular_Selection_Tool.ijm");		
 		addExample(submenu, "Big Cursor", "Big_Cursor_Tool.ijm");		
 		addExample(submenu, "Circle Tool", "Circle_Tool.ijm");
@@ -313,7 +313,7 @@ public class Menus {
 		submenu.addActionListener(listener);
 		menu.add(submenu);
 
-		submenu = new Menu("Macro");
+		submenu = new Chinese.Menu("Macro");
 		addExample(submenu, "Sphere", "Sphere.ijm");
 		addExample(submenu, "Dialog Box", "Dialog_Box.ijm");
 		addExample(submenu, "Process Folder", "Batch_Process_Folder.ijm");
@@ -336,7 +336,7 @@ public class Menus {
 		submenu.addActionListener(listener);
 		menu.add(submenu);
 
-		submenu = new Menu("JavaScript");
+		submenu = new Chinese.Menu("JavaScript");
 		addExample(submenu, "Sphere", "Sphere.js");
 		addExample(submenu, "Plasma Cloud", "Plasma_Cloud.js");
 		addExample(submenu, "Cloud Debugger", "Cloud_Debugger.js");
@@ -370,7 +370,7 @@ public class Menus {
 		submenu.addActionListener(listener);
 		menu.add(submenu);
 		
-		submenu = new Menu("BeanShell");
+		submenu = new Chinese.Menu("BeanShell");
 		addExample(submenu, "Sphere", "Sphere.bsh");
 		addExample(submenu, "Example Plot", "Example_Plot.bsh");
 		addExample(submenu, "Semi-log Plot", "Semi-log_Plot.bsh");
@@ -379,7 +379,7 @@ public class Menus {
 		submenu.addActionListener(listener);
 		menu.add(submenu);
 		
-		submenu = new Menu("Python");
+		submenu = new Chinese.Menu("Python");
 		addExample(submenu, "Sphere", "Sphere.py");
 		addExample(submenu, "Animated Gaussian Blur", "Animated_Gaussian_Blur.py");
 		addExample(submenu, "Spiral Rotation", "Spiral_Rotation.py");
@@ -387,7 +387,7 @@ public class Menus {
 		submenu.addActionListener(listener);
 		menu.add(submenu);
 		
-		submenu = new Menu("Java");
+		submenu = new Chinese.Menu("Java");
 		addExample(submenu, "Sphere", "Sphere_.java");
 		addExample(submenu, "Plasma Cloud", "Plasma_Cloud.java");
 		addExample(submenu, "Gamma Adjuster", "Gamma_Adjuster.java");
@@ -398,7 +398,7 @@ public class Menus {
 		submenu.addActionListener(listener);
 		menu.add(submenu);
 		
-		submenu = new Menu("Games");
+		submenu = new Chinese.Menu("Games");
 		addExample(submenu, "2048", "2048.ijm");
 		addExample(submenu, "Asteroids", "Asteroids.js");
 		addExample(submenu, "Breakout", "Breakout.ijm");
@@ -410,7 +410,7 @@ public class Menus {
 		menu.add(submenu);
 		
 		menu.addSeparator();
-		CheckboxMenuItem item = new CheckboxMenuItem("Autorun Examples");
+		CheckboxMenuItem item = new Chinese.CheckItem("Autorun Examples");
 		menu.add(item);
 		item.addItemListener(ij);
 		item.setState(Prefs.autoRunExamples);
@@ -419,7 +419,7 @@ public class Menus {
 	}
 	
 	private static void addExample(Menu menu, String label, String command) {
-		MenuItem item = new MenuItem(label);
+		MenuItem item = new Chinese.Item(label);
 		menu.add(item);
 		item.setActionCommand(command);
 		fixFontSize(item);
@@ -430,7 +430,7 @@ public class Menus {
  		for (int i=0; i<MAX_OPEN_RECENT_ITEMS; i++) {
 			String path = Prefs.getString("recent" + (i/10)%10 + i%10);
 			if (path==null) break;
-			MenuItem item = new MenuItem(path);
+			MenuItem item = new Chinese.Item(path);
 			openRecentMenu.add(item);
 			item.addActionListener(ij);
 		}
@@ -442,13 +442,13 @@ public class Menus {
 			return;
 		MenuItem item;
 		if (shortcut==0)
-			item = new MenuItem(label);
+			item = new Chinese.Item(label);
 		else {
 			if (shift) {
-				item = new MenuItem(label, new MenuShortcut(shortcut, true));
+				item = new Chinese.Item(label, new MenuShortcut(shortcut, true));
 				shortcuts.put(Integer.valueOf(shortcut+200),label);
 			} else {
-				item = new MenuItem(label, new MenuShortcut(shortcut));
+				item = new Chinese.Item(label, new MenuShortcut(shortcut));
 				shortcuts.put(Integer.valueOf(shortcut),label);
 			}
 		}
@@ -472,7 +472,7 @@ public class Menus {
 	CheckboxMenuItem addCheckboxItem(Menu menu, String label, String className) {
 		pluginsTable.put(label, className);
 		nPlugins++;
-		CheckboxMenuItem item = new CheckboxMenuItem(label);
+		CheckboxMenuItem item = new Chinese.CheckItem(label);
 		menu.add(item);
 		item.addItemListener(ij);
 		item.setState(false);
@@ -483,7 +483,7 @@ public class Menus {
 		String value;
 		String key = name.toLowerCase(Locale.US);
 		int index;
- 		Menu submenu=new Menu(name.replace('_', ' '));
+		Menu submenu=new Chinese.Menu(name.replace('_', ' '));
 		index = key.indexOf(' ');
 		if (index>0)
 			key = key.substring(0, index);
@@ -521,7 +521,7 @@ public class Menus {
  				name = name.substring(0,name.length()-4);
  				if (name.contains("_") && !name.contains(" "))
  					name = name.replace("_", " ");
- 				MenuItem item = new MenuItem(name);
+				MenuItem item = new Chinese.Item(name);
 				submenu.add(item);
 				item.addActionListener(ij);
 				nPlugins++;
@@ -705,7 +705,7 @@ public class Menus {
 		command = command.trim();
 		if (pluginsTable.get(command)!=null) // duplicate command?
 			command = command + " Macro";
-		MenuItem item = new MenuItem(command);
+		MenuItem item = new Chinese.Item(command);
 		addOrdered(menu, item);
 		item.addActionListener(ij);
 		String path = (dir!=null?dir+File.separator:"") + name;
@@ -872,7 +872,7 @@ public class Menus {
 		if (result==null) {
 			int offset = menuName.lastIndexOf('>');
 			if (offset < 0) {
-				result = new Menu(menuName);
+				result = new Chinese.Menu(menuName);
 				if (mbar == null)
 					mbar = new MenuBar();
 				if (menuName.equals("Help"))
@@ -887,7 +887,7 @@ public class Menus {
 				String parentName = menuName.substring(0, offset);
 				String menuItemName = menuName.substring(offset + 1);
 				Menu parentMenu = getMenu(parentName);
-				result = new Menu(menuItemName);
+				result = new Chinese.Menu(menuItemName);
 				addPluginSeparatorIfNeeded(parentMenu);
 				if (readFromProps)
 					result = addSubMenu(parentMenu, menuItemName);
@@ -1194,7 +1194,7 @@ public class Menus {
 
 		if (!force && itemExists)  // duplicate command?
 			command = command + " Plugin";
-		MenuItem item = new MenuItem(command);
+		MenuItem item = new Chinese.Item(command);
 		if (force)
 			addItemSorted(menu,item,0);
 		else
@@ -1219,7 +1219,7 @@ public class Menus {
 			if (s.equals("-"))
 				popup.addSeparator();
 			else if (!s.equals("")) {
-				mi = new MenuItem(s);
+				mi = new Chinese.Item(s);
 				mi.addActionListener(ij);
 				popup.add(mi);
 			}
@@ -1382,7 +1382,7 @@ public class Menus {
 		if (ij==null || win==null)
 			return;
 		String title = win instanceof Frame?((Frame)win).getTitle():((Dialog)win).getTitle();
-		CheckboxMenuItem item = new CheckboxMenuItem(title);
+		CheckboxMenuItem item = new Chinese.CheckItem(title);
 		item.addItemListener(ij);
 		int index = WINDOW_MENU_ITEMS+windowMenuItems2;
 		if (windowMenuItems2>=2)
@@ -1401,7 +1401,7 @@ public class Menus {
 			return;
 		String name = imp.getTitle();
 		String size = ImageWindow.getImageSize(imp);
-		CheckboxMenuItem item = new CheckboxMenuItem(name+" "+size);
+		CheckboxMenuItem item = new Chinese.CheckItem(name+" "+size);
 		item.setActionCommand("" + imp.getID());
 		window.add(item);
 		fixFontSize(item);
@@ -1472,7 +1472,7 @@ public class Menus {
 		}
 		if (count==MAX_OPEN_RECENT_ITEMS)
 			openRecentMenu.remove(MAX_OPEN_RECENT_ITEMS-1);
-		MenuItem item = new MenuItem(path);
+		MenuItem item = new Chinese.Item(path);
 		openRecentMenu.insert(item, 0);
 		item.addActionListener(ij);
 	}
@@ -1520,11 +1520,11 @@ public class Menus {
 		MenuItem item;
 		boolean functionKey = code>=KeyEvent.VK_F1 && code<=KeyEvent.VK_F12;
 		if (code==0)
-			item = new MenuItem(command);
+			item = new Chinese.Item(command);
 		else if (functionKey) {
 			command += " [F"+(code-KeyEvent.VK_F1+1)+"]";
 			shortcuts.put(Integer.valueOf(code),command);
-			item = new MenuItem(command);
+			item = new Chinese.Item(command);
 		} else {
 			shortcuts.put(Integer.valueOf(code),command);
 			int keyCode = code;
@@ -1533,7 +1533,7 @@ public class Menus {
 				keyCode -= 200;
 				shift = true;
 			}
-			item = new MenuItem(command, new MenuShortcut(keyCode, shift));
+			item = new Chinese.Item(command, new MenuShortcut(keyCode, shift));
 		}
 		menu.add(item);
 		item.addActionListener(ij);
@@ -1696,7 +1696,7 @@ public class Menus {
 		//if (cachedFont==null) System.out.println("getFont: "+size0+" "+size+" "+fontSize+" "+scale+" "+checkSize);
 		if (checkSize && IJ.isWindows() && size>17)
 			size = 17; // On Windows, the menu bar font size is set 12 if you set it to >17
-		Font menuFont =  new Font("SanSerif", Font.PLAIN, size);
+		Font menuFont = Chinese.uiFont(new Font("SansSerif", Font.PLAIN, size));
 		return menuFont;
 	}
 

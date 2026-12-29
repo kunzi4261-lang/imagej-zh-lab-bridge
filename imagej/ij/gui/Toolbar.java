@@ -627,68 +627,68 @@ public class Toolbar extends Canvas implements MouseListener, MouseMotionListene
 			IJ.showStatus(name);
 			return;
 		}
-		String hint = " (alt or long click to switch)";
-		String hint2 = " (alt or long click to switch; double click to configure)";
+		String hint = Chinese.text(" (alt or long click to switch)");
+		String hint2 = Chinese.text(" (alt or long click to switch; double click to configure)");
 		switch (tool) {
 			case RECTANGLE:
 				if (rectType==ROUNDED_RECT_ROI)
-					IJ.showStatus("Rectangle, *rounded rect* or rotated rect"+hint);
+					IJ.showStatus(Chinese.text("Rectangle, *rounded rect* or rotated rect")+hint);
 				else if (rectType==ROTATED_RECT_ROI)
-					IJ.showStatus("Rectangle, rounded rect or *rotated rect*"+hint);
+					IJ.showStatus(Chinese.text("Rectangle, rounded rect or *rotated rect*")+hint);
 				else
-					IJ.showStatus("*Rectangle*, rounded rect or rotated rect"+hint);
+					IJ.showStatus(Chinese.text("*Rectangle*, rounded rect or rotated rect")+hint);
 				return;
 			case OVAL:
 				if (ovalType==BRUSH_ROI)
-					IJ.showStatus("Oval, elliptical or *brush* selections"+hint);
+					IJ.showStatus(Chinese.text("Oval, elliptical or *brush* selections")+hint);
 				else if (ovalType==ELLIPSE_ROI)
-					IJ.showStatus("Oval, *elliptical* or brush selections"+hint);
+					IJ.showStatus(Chinese.text("Oval, *elliptical* or brush selections")+hint);
 				else
-					IJ.showStatus("*Oval*, elliptical or brush selections"+hint);
+					IJ.showStatus(Chinese.text("*Oval*, elliptical or brush selections")+hint);
 				return;
 			case POLYGON:
-				IJ.showStatus("Polygon selections");
+				IJ.showStatus(Chinese.text("Polygon selections"));
 				return;
 			case FREEROI:
-				IJ.showStatus("Freehand selections");
+				IJ.showStatus(Chinese.text("Freehand selections"));
 				return;
 			case LINE:
 				if (arrowMode)
-					IJ.showStatus("Straight, segmented or freehand lines, or *arrows*"+hint);
+					IJ.showStatus(Chinese.text("Straight, segmented or freehand lines, or *arrows*")+hint);
 				else
-					IJ.showStatus("*Straight*, segmented or freehand lines, or arrows"+hint);
+					IJ.showStatus(Chinese.text("*Straight*, segmented or freehand lines, or arrows")+hint);
 				return;
 			case POLYLINE:
-				IJ.showStatus("Straight, *segmented* or freehand lines, or arrows"+hint);
+				IJ.showStatus(Chinese.text("Straight, *segmented* or freehand lines, or arrows")+hint);
 				return;
 			case FREELINE:
-				IJ.showStatus("Straight, segmented or *freehand* lines, or arrows"+hint);
+				IJ.showStatus(Chinese.text("Straight, segmented or *freehand* lines, or arrows")+hint);
 				return;
 			case POINT:
 				if (multiPointMode)
-					IJ.showStatus("*Multi-point* or point"+hint2);
+					IJ.showStatus(Chinese.text("*Multi-point* or point")+hint2);
 				else
-					IJ.showStatus("*Point* or multi-point"+hint2);
+					IJ.showStatus(Chinese.text("*Point* or multi-point")+hint2);
 				return;
 			case WAND:
-				IJ.showStatus("Wand (tracing) tool");
+				IJ.showStatus(Chinese.text("Wand (tracing) tool"));
 				return;
 			case TEXT:
-				IJ.showStatus("Text tool (double-click to configure)");
+				IJ.showStatus(Chinese.text("Text tool (double-click to configure)"));
 				return;
 			case MAGNIFIER:
-				IJ.showStatus("Magnifying glass (or \"+\" and \"-\" keys; alt or long click for menu)");
+				IJ.showStatus(Chinese.text("Magnifying glass (or \"+\" and \"-\" keys; alt or long click for menu)"));
 				return;
 			case HAND:
-				IJ.showStatus("Scrolling tool (or press space bar and drag)");
+				IJ.showStatus(Chinese.text("Scrolling tool (or press space bar and drag)"));
 				return;
 			case DROPPER:
 				String fg = foregroundColor.getRed() + "," + foregroundColor.getGreen() + "," + foregroundColor.getBlue();
 				String bg = backgroundColor.getRed() + "," + backgroundColor.getGreen() + "," + backgroundColor.getBlue();
-				IJ.showStatus("Color picker " +  fg + "/"+ bg + " (alt or long click for menu)");
+				IJ.showStatus(Chinese.text("Color picker ") +  fg + "/"+ bg + Chinese.text(" (alt or long click for menu)"));
 				return;
 			case ANGLE:
-				IJ.showStatus("Angle tool");
+				IJ.showStatus(Chinese.text("Angle tool"));
 				return;
 			default:
 				IJ.showStatus("ImageJ "+IJ.getVersion()+" / Java "+System.getProperty("java.version")+(IJ.is64Bit()?" (64-bit)":" (32-bit)"));

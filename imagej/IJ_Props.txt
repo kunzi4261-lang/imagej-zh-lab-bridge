@@ -374,6 +374,7 @@ plug-in03=>"Utilities"
 plug-in04=>"New_"
 plug-in05="Compile and Run...",ij.plugin.Compiler
 plug-in06="Install... [M]",ij.plugin.PluginInstaller
+plug-in07="Export for lab_bridge...",ij.plugin.LabBridgeExporter
 #plug-in07=-
 #plug-in08=>"User_Plugins"
 
