@@ -4,6 +4,8 @@
 
 A partial Simplified Chinese interface for ImageJ 1.x and a local review workflow for registered PanCK, CD8 and DAPI images. Try the synthetic example offline, with no Python installation or model weights.
 
+**[下载 v0.1.0 整合包（ZIP）](https://github.com/kunzi4261-lang/imagej-zh-lab-bridge/releases/download/v0.1.0/imagej-zh-lab-bridge-0.1.0.zip)** · [所有版本和独立组件](https://github.com/kunzi4261-lang/imagej-zh-lab-bridge/releases)
+
 [使用手册](docs/guide.md) · [构建与测试](docs/build.md) · [来源与许可](docs/provenance.md) · [贡献指南](CONTRIBUTING.md) · [更新记录](CHANGELOG.md)
 
 ![ImageJ 实际截图，左侧为中文插件菜单，右侧为 PanCK、CD8 和 DAPI 导出对话框](docs/media/imagej.png)
