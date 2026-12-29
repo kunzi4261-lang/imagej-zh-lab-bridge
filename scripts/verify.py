@@ -258,7 +258,9 @@ def check_python(dist, work, java, browser):
             run(
                 ["node", ROOT / "tests/test_release_browser.cjs", dist],
                 cwd=work,
-                env=env,
+                # On POSIX, Chromium creates a length-limited socket under TMPDIR.
+                # Use the system temp location instead of the nested pip work tree.
+                env=env if os.name == "nt" else None,
                 timeout=120,
             )
         for page, name, sample in (

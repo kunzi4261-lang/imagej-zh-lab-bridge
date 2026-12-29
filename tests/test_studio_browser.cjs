@@ -45,10 +45,13 @@ async function run(html, out, caseId, capture = false) {
   fs.mkdirSync(out, { recursive: true });
   const scratch = path.join(out, "browser_scratch");
   fs.mkdirSync(scratch, { recursive: true });
-  // Playwright 与浏览器自身的临时写入均限测试证据目录。
-  process.env.TMP = scratch;
-  process.env.TEMP = scratch;
-  process.env.TMPDIR = scratch;
+  // POSIX 下 Chromium 的套接字路径有长度限制，沿用系统临时目录。
+  // 各平台的下载文件仍单独保存到测试目录。
+  if (process.platform === "win32") {
+    process.env.TMP = scratch;
+    process.env.TEMP = scratch;
+    process.env.TMPDIR = scratch;
+  }
   const { chromium, executablePath } = browserTools();
   const browser = await chromium.launch({
     headless: true,
